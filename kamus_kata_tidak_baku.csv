@@ -1,0 +1,5001 @@
+No,Kata Tidak Baku,Kata Baku
+1,gk,tidak
+2,ga,tidak
+3,gak,tidak
+4,nggak,tidak
+5,enggak,tidak
+6,kagak,tidak
+7,kgk,tidak
+8,tdk,tidak
+9,tak,tidak
+10,bkn,bukan
+11,bukn,bukan
+12,dr,dari
+13,dri,dari
+14,sm,sama
+15,sma,sama
+16,ama,sama
+17,sy,saya
+18,gw,saya
+19,gue,saya
+20,gua,saya
+21,ane,saya
+22,akuh,saya
+23,aq,saya
+24,ak,saya
+25,sya,saya
+26,km,kamu
+27,kmu,kamu
+28,loe,kamu
+29,lu,kamu
+30,elu,kamu
+31,ente,kamu
+32,u,kamu
+33,qmu,kamu
+34,dy,dia
+35,diaa,dia
+36,doi,dia
+37,beliauu,beliau
+38,mrk,mereka
+39,mreka,mereka
+40,kalian2,kalian
+41,org,orang
+42,orng,orang
+43,org2,orang-orang
+44,bgt,banget
+45,bgtt,banget
+46,bangettt,banget
+47,bnr,benar
+48,bner,benar
+49,bnrn,benar
+50,btul,betul
+51,yg,yang
+52,ygk,yang
+53,ygmn,bagaimana
+54,gmn,bagaimana
+55,gmnnih,bagaimana
+56,gmna,bagaimana
+57,bgmn,bagaimana
+58,knp,kenapa
+59,kenp,kenapa
+60,knpa,kenapa
+61,krn,karena
+62,karna,karena
+63,krna,karena
+64,sdh,sudah
+65,udh,sudah
+66,uda,sudah
+67,udhh,sudah
+68,blm,belum
+69,lom,belum
+70,belom,belum
+71,blom,belum
+72,trs,terus
+73,trs2an,terus-terusan
+74,truz,terus
+75,aja,saja
+76,aj,saja
+77,ajh,saja
+78,doang,saja
+79,tok,saja
+80,cuma,hanya
+81,cm,hanya
+82,cmn,hanya
+83,hny,hanya
+84,tp,tetapi
+85,tpi,tetapi
+86,tapii,tetapi
+87,btw,ngomong-ngomong
+88,jd,jadi
+89,jdnya,jadinya
+90,jdi,jadi
+91,jdh,jadi
+92,krg,kurang
+93,kurng,kurang
+94,sdkt,sedikit
+95,dkit,sedikit
+96,skit,sedikit
+97,bsk,besok
+98,bsok,besok
+99,kemrn,kemarin
+100,kmrn,kemarin
+101,skrg,sekarang
+102,skrng,sekarang
+103,sekrg,sekarang
+104,ntar,nanti
+105,entar,nanti
+106,nti,nanti
+107,ntr,nanti
+108,mlm,malam
+109,pgi,pagi
+110,siank,siang
+111,soree,sore
+112,dlu,dulu
+113,dlu,dulu
+114,dl,dulu
+115,trsny,terusnya
+116,plg,pulang
+117,brgkt,berangkat
+118,smpe,sampai
+119,ampe,sampai
+120,sampe,sampai
+121,nyampe,sampai
+122,dpt,dapat
+123,dapet,dapat
+124,dpet,dapat
+125,ptg,penting
+126,pntg,penting
+127,msh,masih
+128,masi,masih
+129,mshh,masih
+130,udhah,sudah
+131,bsa,bisa
+132,bisaa,bisa
+133,isa,bisa
+134,gbs,tidak bisa
+135,gabisa,tidak bisa
+136,gkbs,tidak bisa
+137,mauu,mau
+138,mo,mau
+139,mw,mau
+140,pgn,ingin
+141,pngn,ingin
+142,kepgn,ingin
+143,syg,sayang
+144,sayank,sayang
+145,cintaa,cinta
+146,ksh,kasih
+147,mksh,terima kasih
+148,makasih,terima kasih
+149,makasi,terima kasih
+150,thx,terima kasih
+151,tq,terima kasih
+152,ty,terima kasih
+153,sory,maaf
+154,sorry,maaf
+155,maf,maaf
+156,maap,maaf
+157,mff,maaf
+158,pls,tolong
+159,plis,tolong
+160,tololll,tolol
+161,anj,anjing
+162,anjg,anjing
+163,anjir,anjing
+164,anjay,anjing
+165,anjim,anjing
+166,bgst,bangsat
+167,bgsd,bangsat
+168,bangke,bangkai
+169,kampretz,kampret
+170,sialanx,sialan
+171,wtf,apa ini
+172,lol,tertawa
+173,wkwk,tertawa
+174,wkwkwk,tertawa
+175,wkwwk,tertawa
+176,hehe,tertawa
+177,xixi,tertawa
+178,awokwok,tertawa
+179,kwkw,tertawa
+180,hahaha,tertawa
+181,btw,ngomong-ngomong
+182,otw,sedang dalam perjalanan
+183,cmiiw,koreksi jika saya salah
+184,imo,menurut saya
+185,imho,menurut saya
+186,fyi,untuk informasi
+187,asap,sesegera mungkin
+188,rip,beristirahat dalam damai
+189,idk,saya tidak tahu
+190,idc,saya tidak peduli
+191,ikr,saya juga berpikir demikian
+192,tbh,sejujurnya
+193,afaik,setahu saya
+194,omg,ya Tuhan
+195,lmao,tertawa terbahak-bahak
+196,brb,segera kembali
+197,afk,tidak berada di depan perangkat
+198,dm,pesan langsung
+199,pm,pesan pribadi
+200,ss,tangkapan layar
+201,pc,percakapan pribadi
+202,vc,panggilan video
+203,gc,grup percakapan
+204,pmn,permainan
+205,mabar,main bersama
+206,mbois,keren
+207,mantul,mantap betul
+208,mantapjiwa,mantap
+209,kuy,ayo
+210,yuks,ayo
+211,cus,ayo
+212,gas,ayo
+213,gass,ayo
+214,gaskan,mulai
+215,hayuk,ayo
+216,skuy,ayo
+217,letsgo,ayo
+218,ayok,ayo
+219,yuklah,ayo
+220,mager,malas bergerak
+221,gabut,tidak ada kegiatan
+222,gabutz,tidak ada kegiatan
+223,gabisaa,tidak bisa
+224,gabener,tidak benar
+225,julid,iri hati
+226,julit,suka mencela
+227,nyinyir,suka mencela
+228,halu,berkhayal
+229,halusinasi,berkhayal
+230,bucin,budak cinta
+231,sobatmisqueen,orang kurang mampu
+232,miskinclub,orang kurang mampu
+233,sultan,orang kaya
+234,crazyrich,orang kaya
+235,cogan,cowok tampan
+236,cecan,cewek cantik
+237,cewek,perempuan
+238,cowok,laki-laki
+239,cwk,cewek
+240,cwk,cowok
+241,doiii,dia
+242,bestie,sahabat
+243,besti,sahabat
+244,besty,sahabat
+245,sob,sahabat
+246,sobat,teman
+247,bro,saudara
+248,broh,saudara
+249,sis,saudari
+250,gan,juragan
+251,agan,juragan
+252,jurig,hantu
+253,mimin,admin
+254,min,admin
+255,momod,moderator
+256,mod,moderator
+257,netijen,warganet
+258,netizen,warganet
+259,warganettt,warganet
+260,nitip,menitipkan
+261,nitipsendal,mengikuti diskusi
+262,kepo,ingin tahu
+263,kepoan,terlalu ingin tahu
+264,stalking,mengamati
+265,ngepoin,mencari tahu
+266,ngerumpi,bergosip
+267,gosipin,membicarakan
+268,spill,bagikan informasi
+269,spilldong,bagikan informasi
+270,spilll,bagikan informasi
+271,flexing,pamer
+272,pansos,panjat sosial
+273,sokap,sok akrab
+274,soktau,sok tahu
+275,sotoy,sok tahu
+276,songong,sombong
+277,jumawa,sombong
+278,lebay,berlebihan
+279,alay,norak
+280,norakkk,norak
+281,receh,lucu sederhana
+282,lawak,lucu
+283,ngakak,tertawa
+284,ketawa,tertawa
+285,cekikikan,tertawa
+286,pecah,sangat lucu
+287,pecahbanget,sangat lucu
+288,gemoy,menggemaskan
+289,gemes,gemas
+290,gemayy,menggemaskan
+291,uwu,menggemaskan
+292,rawrr,menggemaskan
+293,imutz,imut
+294,imuttt,imut
+295,lucuu,lucu
+296,lucuk,lucu
+297,cantikk,cantik
+298,gantengg,ganteng
+299,kereenn,keren
+300,kereeenn,keren
+301,mantapp,mantap
+302,mantaaap,mantap
+303,sippp,baik
+304,okeh,baik
+305,okey,baik
+306,okee,baik
+307,okedeh,baik
+308,oksip,baik
+309,siplah,baik
+310,sipdeh,baik
+311,cihuy,senang
+312,asyik,menyenangkan
+313,asik,menyenangkan
+314,asique,menyenangkan
+315,seruuy,menyenangkan
+316,yahh,ya
+317,iyah,ya
+318,iyaa,ya
+319,iyes,ya
+320,yoi,ya
+321,yoi,ya
+322,yup,ya
+323,yaps,ya
+324,betulll,betul
+325,betull,betul
+326,siapp,siap
+327,siappp,siap
+328,siapbos,siap
+329,siapgan,siap
+330,amanah,aman
+331,amanin,amankan
+332,amanbro,aman
+333,beresin,selesaikan
+334,beres,selesai
+335,kelar,selesai
+336,kelarr,selesai
+337,selow,santai
+338,slow,santai
+339,santuy,santai
+340,sans,santai
+341,nyantai,bersantai
+342,rebahan,berbaring
+343,rebahanterus,berbaring
+344,nongki,berkumpul
+345,nongkrong,berkumpul
+346,ngopi,minum kopi
+347,ngemil,makan camilan
+348,mukbang,siaran makan
+349,healing,menenangkan diri
+350,staycation,berlibur singkat
+351,travelling,bepergian
+352,trip,perjalanan
+353,cabs,pergi
+354,cabut,pergi
+355,otwyy,sedang dalam perjalanan
+356,cuslah,ayo pergi
+357,ngacir,lari
+358,kaburrr,kabur
+359,meluncur,berangkat
+360,gaskeun,mulai
+361,jom,ayo
+362,monggo,silakan
+363,monggoh,silakan
+364,silahkeun,silakan
+365,punten,permisi
+366,maturtengkyu,terima kasih
+367,thxbro,terima kasih
+368,makacih,terima kasih
+369,tenkyu,terima kasih
+370,tengkyu,terima kasih
+371,terimakacih,terima kasih
+372,syap,siap
+373,sap,siap
+374,yuuk,ayo
+375,yuuks,ayo
+376,ayoook,ayo
+377,cuskeun,ayo pergi
+378,gaspol,mulai sepenuhnya
+379,gokil,luar biasa
+380,gilak,luar biasa
+381,gilsss,luar biasa
+382,edan,luar biasa
+383,edun,luar biasa
+384,epic,luar biasa
+385,legend,legendaris
+386,legit,asli
+387,valid,benar
+388,real,nyata
+389,ril,minimalisasi: nyata
+390,relate,berhubungan
+391,relatable,mudah dipahami
+392,deep,mendalam
+393,mindblowing,menakjubkan
+394,mindset,pola pikir
+395,cringe,memalukan
+396,awkward,canggung
+397,random,acak
+398,worthit,sepadan
+399,worthitbanget,sangat sepadan
+400,unfaedah,tidak bermanfaat
+401,fyp,halaman rekomendasi
+402,fypdong,masuk halaman rekomendasi
+403,fypp,halaman rekomendasi
+404,viral,terkenal luas
+405,viralbanget,sangat viral
+406,trending,sedang populer
+407,trendingtopik,topik populer
+408,up,naikkan
+409,upin,naikkan
+410,updong,naikkan
+411,bump,naikkan
+412,repost,unggah ulang
+413,reupload,unggah ulang
+414,retweet,bagikan ulang
+415,retwit,bagikan ulang
+416,rt,bagikan ulang
+417,qrt,kutip unggahan
+418,thread,utas
+419,trit,utas
+420,captionn,keterangan
+421,capt,keterangan
+422,feed,beranda
+423,instastory,cerita Instagram
+424,story,cerita
+425,sw,status WhatsApp
+426,snap,foto singkat
+427,snapgram,cerita Instagram
+428,live,siaran langsung
+429,livenya,siaran langsung
+430,streaming,siaran
+431,stream,siaran
+432,podcast,siniar
+433,podkes,siniar
+434,konten,isi
+435,content,isi
+436,creator,pembuat konten
+437,influencer,pemengaruh
+438,selebgram,selebritas Instagram
+439,youtuber,pembuat video YouTube
+440,streamer,penyiar daring
+441,subscriber,pelanggan
+442,subs,pelanggan
+443,follback,ikuti balik
+444,folbek,ikuti balik
+445,fb,ikuti balik
+446,followers,pengikut
+447,follower,pengikut
+448,fol,pengikut
+449,unfol,berhenti mengikuti
+450,unfollow,berhenti mengikuti
+451,like,suka
+452,likes,suka
+453,liked,disukai
+454,dislike,tidak suka
+455,komen,komentar
+456,komennya,komentar
+457,comen,komentar
+458,comment,komentar
+459,share,bagikan
+460,sharing,berbagi
+461,save,simpan
+462,saved,disimpan
+463,bookmark,penanda
+464,notif,notifikasi
+465,notifnya,notifikasi
+466,notifin,beri tahu
+467,mute,bisukan
+468,unmute,aktifkan suara
+469,block,blokir
+470,blok,blokir
+471,unblock,buka blokir
+472,report,laporkan
+473,reported,dilaporkan
+474,spam,pesan sampah
+475,spammm,pesan sampah
+476,scam,penipuan
+477,scammer,penipu
+478,hoax,berita bohong
+479,hoaks,berita bohong
+480,fake,palsu
+481,fakeacc,akun palsu
+482,akunbodong,akun palsu
+483,alter,akun alternatif
+484,secondacc,akun kedua
+485,backupacc,akun cadangan
+486,adminn,admin
+487,mince,admin
+488,minceu,admin
+489,miminya,admin
+490,adminnya,admin
+491,login,masuk
+492,logout,keluar
+493,signout,keluar
+494,signin,masuk
+495,register,daftar
+496,signup,mendaftar
+497,link,tautan
+498,linknya,tautan
+499,url,alamat tautan
+500,bio,biografi singkat
+501,linkbio,tautan profil
+502,cekbio,periksa profil
+503,cekidot,lihat
+504,cekrek,memotret
+505,selfie,swafoto
+506,wefie,foto bersama
+507,photobox,bilik foto
+508,fotbar,foto bersama
+509,pap,kirim foto
+510,papdong,kirim foto
+511,papnow,kirim foto sekarang
+512,paptt,kirim foto
+513,cam,kamera
+514,camon,nyalakan kamera
+515,camoff,kamera mati
+516,camup,kamera aktif
+517,micon,mikrofon aktif
+518,micoff,mikrofon mati
+519,unmuteya,aktifkan suara
+520,zoom,rapat daring
+521,gmeet,Google Meet
+522,meet,rapat
+523,meeting,rapat
+524,miting,rapat
+525,webinar,seminar daring
+526,seminaronline,seminar daring
+527,kelasonline,kelas daring
+528,daring,dalam jaringan
+529,luring,luar jaringan
+530,offline,luar jaringan
+531,online,dalam jaringan
+532,onlen,dalam jaringan
+533,oncam,kamera aktif
+534,jamet,Jawa metal
+535,jamett,Jawa metal
+536,jametkuproy,Jawa metal kuproy
+537,kuproy,kuli proyek
+538,mendangmending,membandingkan
+539,hedon,hidup berlebihan
+540,bokek,tidak punya uang
+541,kere,miskin
+542,kismin,miskin
+543,kantongkering,tidak punya uang
+544,boncos,rugi
+545,zonk,gagal
+546,apes,sial
+547,sialll,sial
+548,tekor,rugi
+549,cuan,untung
+550,cuanki,bukan cuan (makanan)
+551,untunggg,untung
+552,profit,keuntungan
+553,loss,kerugian
+554,minus,kekurangan
+555,nombok,menambah biaya
+556,modalin,memberi modal
+557,patungan,berbagi biaya
+558,traktir,membayari
+559,nraktir,membayari
+560,bayarin,membayari
+561,bayarinn,membayari
+562,tf,transfer
+563,trf,transfer
+564,transferan,transfer
+565,rek,rekening
+566,rekeningnya,rekening
+567,ewallet,dompet digital
+568,gopay,dompet digital
+569,ovo,dompet digital
+570,dana,dompet digital
+571,shopeepay,dompet digital
+572,qris,kode pembayaran
+573,cod,bayar di tempat
+574,checkout,selesaikan pembelian
+575,co,selesaikan pembelian
+576,keranjangkuning,tautan produk
+577,diskon,potongan harga
+578,diskonnya,potongan harga
+579,promo,promosi
+580,cashback,uang kembali
+581,voucher,kupon
+582,gratisongkir,gratis ongkos kirim
+583,ongkir,ongkos kirim
+584,resi,nomor pengiriman
+585,kurir,pengantar
+586,paket,barang kiriman
+587,paketan,barang kiriman
+588,unboxing,membuka kemasan
+589,review,ulasan
+590,riviu,ulasan
+591,testimoni,kesaksian
+592,rating,penilaian
+593,bintang5,penilaian terbaik
+594,wishlist,daftar keinginan
+595,wishlistku,daftar keinginan
+596,preorder,pesan terlebih dahulu
+597,po,pesan terlebih dahulu
+598,ready,tersedia
+599,readystock,stok tersedia
+600,restock,isi ulang stok
+601,soldout,habis terjual
+602,habisbanget,habis
+603,limited,terbatas
+604,limitededition,edisi terbatas
+605,ori,asli
+606,original,asli
+607,kw,tiruan
+608,kwsuper,tiruan berkualitas tinggi
+609,gradeori,mendekati asli
+610,murce,murah sekali
+611,murmer,murah meriah
+612,murahbanget,sangat murah
+613,mahalbanget,sangat mahal
+614,worth,layak
+615,worthbanget,sangat layak
+616,overprice,terlalu mahal
+617,murahmeriah,murah meriah
+618,borong,membeli banyak
+619,borongan,pembelian banyak
+620,lapak,tempat berjualan
+621,lapaknya,tempat berjualan
+622,seller,penjual
+623,reseller,penjual kembali
+624,dropshipper,penjual tanpa stok
+625,buyer,pembeli
+626,cust,pelanggan
+627,customer,pelanggan
+628,pelanggansetia,pelanggan tetap
+629,thanksorder,terima kasih atas pesanan
+630,orderan,pesanan
+631,ordernya,pesanan
+632,cancel,batalkan
+633,cancelled,dibatalkan
+634,refund,pengembalian dana
+635,retur,pengembalian barang
+636,komplen,keluhan
+637,complaint,keluhan
+638,cs,layanan pelanggan
+639,helpdesk,pusat bantuan
+640,help,tolong
+641,tolongin,tolong
+642,pliss,tolong
+643,plisbanget,tolong
+644,urgent,mendesak
+645,urgenth,mendesak
+646,asliii,sungguh
+647,jujurly,jujur
+648,jujuraja,sejujurnya
+649,seriusan,serius
+650,seriuss,serius
+651,fix,pasti
+652,fixx,pasti
+653,fixbanget,sangat pasti
+654,fixsih,pasti
+655,yakinnih,yakin
+656,yakeen,yakin
+657,sumpah,bersungguh-sungguh
+658,demiapa,benarkah
+659,demigod,sungguh
+660,demi,sungguh
+661,astaga,terkejut
+662,yaampun,ya ampun
+663,ampunnn,ampun
+664,buset,terkejut
+665,busett,terkejut
+666,beuh,terkejut
+667,bejir,terkejut
+668,bjir,terkejut
+669,beuhh,terkejut
+670,weh,wah
+671,woilah,wah
+672,wih,wah
+673,wihh,wah
+674,wahhh,wah
+675,anjass,luar biasa
+676,anjrot,terkejut
+677,astagfirullah,astagfirullah
+678,masyaallah,masyaallah
+679,subhanallah,subhanallah
+680,alhamdulillah,alhamdulillah
+681,insyaallah,insyaallah
+682,aamiin,amin
+683,amiin,amin
+684,aminnn,amin
+685,yaallah,ya Allah
+686,allahumma,ya Allah
+687,doain,doakan
+688,mohondoa,memohon doa
+689,barakallah,semoga diberkahi
+690,jazakallah,semoga Allah membalas kebaikan
+691,tabarakallah,Maha Berkah Allah
+692,ukhti,saudari
+693,akhi,saudara
+694,ikhwan,saudara
+695,akhwat,saudari
+696,ana,saya
+697,antum,anda
+698,enteh,anda
+699,entek,anda
+700,afwan,maaf
+701,syukron,terima kasih
+702,na'am,ya
+703,naam,ya
+704,afkbro,tidak berada di depan perangkat
+705,btwbro,ngomong-ngomong
+706,brodie,saudara
+707,broski,saudara
+708,sisca,saudari
+709,bestfriend,sahabat
+710,homie,teman
+711,bestfriendku,sahabat
+712,bestiebanget,sahabat
+713,squad,kelompok
+714,geng,kelompok
+715,circle,lingkaran pertemanan
+716,innercircle,lingkaran terdekat
+717,partner,rekan
+718,partnerincrime,teman dekat
+719,teammate,rekan satu tim
+720,timku,tim saya
+721,nongss,berkumpul
+722,ngab,abang
+723,bang,abang
+724,bangett,banget
+725,mba,mbak
+726,mbakkk,mbak
+727,masbro,mas
+728,maszeh,mas
+729,pakbos,bapak
+730,bukbos,ibu
+731,buk,ibu
+732,pakdhe,paman
+733,budhe,bibi
+734,om,paman
+735,tante,bibi
+736,sepuh,orang yang dihormati
+737,sesepuh,orang yang dituakan
+738,suhu,ahli
+739,master,ahli
+740,mastah,ahli
+741,proplayer,pemain profesional
+742,newbie,pemula
+743,nub,pemula
+744,noob,pemula
+745,pro,mahir
+746,proo,mahir
+747,gg,hebat
+748,ggwp,permainan yang bagus
+749,ez,mudah
+750,ezzz,mudah
+751,afk,tidak berada di depan perangkat
+752,lag,keterlambatan
+753,nge-lag,mengalami keterlambatan
+754,dc,terputus
+755,disconnect,terputus
+756,pinggede,latensi tinggi
+757,bug,kesalahan sistem
+758,glitch,gangguan sistem
+759,cheat,curang
+760,hacker,peretas
+761,ngehack,meretas
+762,ban,larangan akses
+763,banned,dilarang
+764,unban,membuka larangan
+765,reportin,laporkan
+766,pushrank,menaikkan peringkat
+767,rank,peringkat
+768,ranked,peringkat
+769,mvp,pemain terbaik
+770,carry,membawa kemenangan
+771,feedterus,terus kalah
+772,ngetroll,mengganggu permainan
+773,toxic,berperilaku buruk
+774,toxicbanget,sangat buruk
+775,bacot,banyak bicara
+776,bacott,banyak bicara
+777,caper,cari perhatian
+778,caperr,cari perhatian
+779,modus,memiliki maksud tertentu
+780,modusin,mendekati dengan maksud tertentu
+781,gombal,rayuan
+782,gombalin,merayu
+783,pdkt,pendekatan
+784,pdktan,pendekatan
+785,php,pemberi harapan palsu
+786,friendzone,hubungan pertemanan
+787,moveon,melupakan masa lalu
+788,moveonn,melupakan masa lalu
+789,balikan,kembali menjalin hubungan
+790,putus,berpisah
+791,putusin,mengakhiri hubungan
+792,selingkuh,tidak setia
+793,pelakor,perebut laki-laki orang
+794,pebinor,perebut bini orang
+795,baper,terbawa perasaan
+796,baperan,mudah terbawa perasaan
+797,salting,salah tingkah
+798,salfok,salah fokus
+799,salfokkk,salah fokus
+800,geer,terlalu percaya diri
+801,geje,tidak jelas
+802,gaje,tidak jelas
+803,gajebo,tidak jelas
+804,jayus,tidak lucu
+805,jayuzz,tidak lucu
+806,krik,sunyi
+807,krikk,sunyi
+808,krikkrik,sunyi
+809,auto,langsung
+810,automasi,otomatis
+811,autojago,langsung mahir
+812,autokaya,langsung kaya
+813,autocuan,langsung untung
+814,autoheal,langsung pulih
+815,autowin,langsung menang
+816,autolike,suka otomatis
+817,autofollow,ikuti otomatis
+818,autoapprove,langsung disetujui
+819,autoreject,langsung ditolak
+820,autololos,langsung lolos
+821,miminbaik,admin baik
+822,mageran,malas bergerak
+823,gabuters,tidak ada kegiatan
+824,halubanget,sangat berkhayal
+825,haludeck,berkhayal
+826,julidbanget,sangat iri hati
+827,juliders,orang yang suka mencela
+828,bucinmax,sangat bucin
+829,bucinakut,budak cinta
+830,sadboy,pria sedih
+831,sadgirl,wanita sedih
+832,sadboi,pria sedih
+833,sad,sedih
+834,happyyy,bahagia
+835,happy,bahagia
+836,hepi,bahagia
+837,seneng,senang
+838,senengg,senang
+839,senenk,senang
+840,sedihhh,sedih
+841,kecewaa,kecewa
+842,kesell,kesal
+843,keselbanget,sangat kesal
+844,marahhh,marah
+845,emosi,marah
+846,emosian,mudah marah
+847,ngamuk,marah
+848,ngeselin,menjengkelkan
+849,nyebelin,menjengkelkan
+850,nyesek,sesak
+851,sesekk,sesak
+852,patahati,patah hati
+853,galau,bingung
+854,galaubrutal,sangat galau
+855,galers,orang galau
+856,overthinking,berpikir berlebihan
+857,ovt,berpikir berlebihan
+858,ovthink,berpikir berlebihan
+859,burnout,kelelahan mental
+860,burnedout,kelelahan mental
+861,mentalbreakdown,gangguan emosi
+862,hectic,sibuk
+863,sibukkk,sibuk
+864,busy,sibuk
+865,workaholic,gila kerja
+866,ngerjain,mengerjakan
+867,ngerja,mengerjakan
+868,ngerapiin,merapikan
+869,berantakan,tidak rapi
+870,acakadut,berantakan
+871,ambyar,hancur
+872,amburadul,berantakan
+873,hancurlebur,hancur
+874,ancur,hancur
+875,ambyarrr,hancur
+876,keos,kacau
+877,chaos,kacau
+878,chaotic,kacau
+879,rusuh,kacau
+880,ricuh,kacau
+881,damaiii,damai
+882,tentrem,tenang
+883,ayem,tenang
+884,kalem,tenang
+885,kalemm,tenang
+886,cool,tenang
+887,coolbanget,sangat tenang
+888,adem,sejuk
+889,ademayem,tenang
+890,adembanget,sangat sejuk
+891,hausvalidasi,ingin pengakuan
+892,validasii,pengakuan
+893,insecure,tidak percaya diri
+894,insekyur,tidak percaya diri
+895,insecure,tidak percaya diri
+896,percaya-dirilebih,percaya diri
+897,pd,percaya diri
+898,minder,kurang percaya diri
+899,minderr,kurang percaya diri
+900,pemalu,malu
+901,maluu,malu
+902,malubanget,sangat malu
+903,salahtingkah,salah tingkah
+904,grogi,gugup
+905,grogian,mudah gugup
+906,degdegan,berdebar
+907,deg2an,berdebar
+908,degdegser,berdebar
+909,degdegan,berdebar
+910,nervous,gugup
+911,panik,cemas
+912,panikk,cemas
+913,cemass,cemas
+914,cemungut,semangat
+915,semangatt,semangat
+916,semangattt,semangat
+917,spirit,semangat
+918,keepstrong,tetap kuat
+919,staystrong,tetap kuat
+920,youcandoit,kamu bisa
+921,goodluck,semoga berhasil
+922,glhf,semoga beruntung dan bersenang-senang
+923,congrats,selamat
+924,congratss,selamat
+925,selamatt,selamat
+926,hbd,selamat ulang tahun
+927,hbdd,selamat ulang tahun
+928,happybirthday,selamat ulang tahun
+929,metultah,selamat ulang tahun
+930,metanniv,selamat hari jadi
+931,anniv,hari jadi
+932,anniversary,hari jadi
+933,ultah,ulang tahun
+934,ulangtaon,ulang tahun
+935,ultahh,ulang tahun
+936,metpagi,selamat pagi
+937,metsiang,selamat siang
+938,metsore,selamat sore
+939,metmalam,selamat malam
+940,selamatsiang,selamat siang
+941,slmt,selamat
+942,slmtt,selamat
+943,slamet,selamat
+944,mettidur,selamat tidur
+945,bobok,tidur
+946,bobokcantik,tidur
+947,boboksiang,tidur siang
+948,bobo,tidur
+949,tidurrr,tidur
+950,ngantuk,mengantuk
+951,ngantuq,mengantuk
+952,ngantukk,mengantuk
+953,begadang,tidak tidur
+954,begadanggg,tidak tidur
+955,begadangers,orang yang begadang
+956,melek,terjaga
+957,merem,menutup mata
+958,meremmelek,setengah sadar
+959,melekterus,tetap terjaga
+960,ngopiulu,minum kopi dahulu
+961,kopdar,bertemu langsung
+962,kopiitem,kopi hitam
+963,kopsus,kopi susu
+964,kopken,kopi
+965,ngafe,pergi ke kafe
+966,cafee,kafe
+967,nongkidulu,berkumpul dahulu
+968,nongskuy,ayo berkumpul
+969,hangout,berkumpul
+970,jalanjalan,berjalan-jalan
+971,jalanjalan,berjalan-jalan
+972,travell,bepergian
+973,piknik,berwisata
+974,liburann,liburan
+975,vacay,liburan
+976,vacation,liburan
+977,holiday,liburan
+978,staysafe,tetap aman
+979,jagakesehatan,menjaga kesehatan
+980,gws,lekas sembuh
+981,getwellsoon,lekas sembuh
+982,lekassembuh,lekas sembuh
+983,sakittt,sakit
+984,tepar,terbaring lemah
+985,drop,menurun
+986,dropbanget,sangat menurun
+987,tumbang,jatuh sakit
+988,kolaps,pingsan
+989,pingsann,pingsan
+990,sembuhh,sembuh
+991,warbyasah,luar biasa
+992,warbiasak,luar biasa
+993,mantab,mantap
+994,mantabb,mantap
+995,mantuljiwa,mantap
+996,jos,bagus
+997,josgandos,sangat bagus
+998,maknyus,sangat enak
+999,maknyuss,sangat enak
+1000,cihui,senang
+1001,cakep,bagus
+1002,cakepp,bagus
+1003,kece,keren
+1004,kecee,keren
+1005,kecebaday,sangat keren
+1006,keceabis,sangat keren
+1007,epicbanget,sangat luar biasa
+1008,kerenabis,sangat keren
+1009,topmarkotop,sangat bagus
+1010,ajib,bagus
+1011,ajibb,bagus
+1012,cadas,hebat
+1013,mantapjiwaa,mantap
+1014,josss,bagus
+1015,sangar,hebat
+1016,sangarrr,hebat
+1017,ggparah,sangat hebat
+1018,dewa,sangat ahli
+1019,dewadewa,sangat ahli
+1020,saktii,sakti
+1021,sultanbanget,sangat kaya
+1022,tajir,kaya
+1023,tajirr,kaya
+1024,tajirmelintir,sangat kaya
+1025,borju,borjuis
+1026,crazyrichindonesia,orang kaya
+1027,sultanakbar,orang kaya
+1028,hartakhtata,"harta, tahta, cinta"
+1029,orangberduit,orang kaya
+1030,berkecukupan,cukup
+1031,mepet,hampir habis
+1032,seret,sulit
+1033,kantongtipis,sedikit uang
+1034,dompetmenangis,tidak punya uang
+1035,kerehore,miskin
+1036,ngeluh,mengeluh
+1037,ngeluhterus,sering mengeluh
+1038,ngedumel,mengomel
+1039,ngomel,memarahi
+1040,ngedumell,mengomel
+1041,curhat,mencurahkan isi hati
+1042,curcol,curhat colongan
+1043,curhatt,mencurahkan isi hati
+1044,ceritadong,ceritakan
+1045,cercol,bercerita
+1046,sharingtime,berbagi cerita
+1047,spilltea,bagikan informasi
+1048,tehpanas,gosip
+1049,gosiphangat,gosip terbaru
+1050,drama,perselisihan
+1051,drakor,drama Korea
+1052,kdrama,drama Korea
+1053,kpop,musik pop Korea
+1054,kpopers,penggemar K-Pop
+1055,army,penggemar BTS
+1056,blink,penggemar BLACKPINK
+1057,once,penggemar TWICE
+1058,nctzen,penggemar NCT
+1059,fandom,komunitas penggemar
+1060,bias,idola favorit
+1061,biaswrecker,penggoyah idola favorit
+1062,stan,mengidolakan
+1063,fangirling,menggemari
+1064,fanboy,penggemar pria
+1065,fanbase,komunitas penggemar
+1066,otwnikah,menuju pernikahan
+1067,nikahmuda,menikah muda
+1068,halal,sah
+1069,halalin,menikahi
+1070,jodoh,pasangan
+1071,jodohku,pasangan saya
+1072,gebetan,orang yang disukai
+1073,gebet,mendekati
+1074,doiii,dia
+1075,sidoi,dia
+1076,mantan,bekas pasangan
+1077,mantulmantan,mantan
+1078,mantanku,bekas pasangan
+1079,clbk,cinta lama bersemi kembali
+1080,pdktin,mendekati
+1081,naksir,menyukai
+1082,naksirr,menyukai
+1083,nembak,menyatakan cinta
+1084,ditolak,tidak diterima
+1085,ditikung,direbut
+1086,jadian,berpacaran
+1087,taken,memiliki pasangan
+1088,single,sendiri
+1089,singel,sendiri
+1090,jombs,jomblo
+1091,jomlo,jomblo
+1092,jombloakut,jomblo
+1093,jones,jomblo ngenes
+1094,jojoba,jomblo-jomblo bahagia
+1095,malming,malam minggu
+1096,malmingan,menghabiskan malam minggu
+1097,maljum,malam Jumat
+1098,satnight,malam minggu
+1099,pejuanghalal,orang yang mencari pasangan halal
+1100,pejuangsubuh,orang yang rajin salat subuh
+1101,santetonline,penipuan daring
+1102,pinjol,pinjaman online
+1103,judol,judi online
+1104,slot,permainan judi
+1105,gacor,berhasil
+1106,maxwin,kemenangan maksimal
+1107,withdraw,penarikan dana
+1108,wd,penarikan dana
+1109,depo,deposit
+1110,deposit,setoran
+1111,cuanbesar,keuntungan besar
+1112,boncosparah,kerugian besar
+1113,rungkad,jatuh
+1114,rungkadentek,jatuh total
+1115,sakau,ketagihan
+1116,fly,melayang
+1117,ngefly,melayang
+1118,ngeblank,kosong pikiran
+1119,blank,kosong
+1120,hang,macet
+1121,error,kesalahan
+1122,eror,kesalahan
+1123,erorr,kesalahan
+1124,lemot,lambat
+1125,lemott,lambat
+1126,loadinglama,memuat lama
+1127,buffering,penyanggaan
+1128,buffer,penyanggaan
+1129,restart,mulai ulang
+1130,reboot,mulai ulang
+1131,shutdown,matikan
+1132,shutdownn,matikan
+1133,install,pasang
+1134,instal,pasang
+1135,uninstall,hapus pemasangan
+1136,update,pembaruan
+1137,updet,pembaruan
+1138,upgrade,peningkatan
+1139,downgrade,penurunan
+1140,patch,tambalan
+1141,maintenance,pemeliharaan
+1142,mnt,sebentar
+1143,sebentarr,sebentar
+1144,ntd,nanti dulu
+1145,otwgas,sedang menuju
+1146,gaskeunbro,ayo mulai
+1147,cuskeunkeun,ayo pergi
+1148,hayukgas,ayo
+1149,skuyy,ayo
+1150,yuukgas,ayo
+1151,bytheway,ngomong-ngomong
+1152,otoh,di sisi lain
+1153,cmon,ayo
+1154,letsgoo,ayo
+1155,letsgow,ayo
+1156,letsdoit,mari lakukan
+1157,done,selesai
+1158,donebang,selesai
+1159,beresss,selesai
+1160,amanbos,aman
+1161,okegas,baik
+1162,sipmantap,baik
+1163,noted,dipahami
+1164,notedmin,dipahami
+1165,notedd,dipahami
+1166,understood,dipahami
+1167,copythat,dipahami
+1168,roger,dipahami
+1169,rogerthat,dipahami
+1170,siapsiap,bersiap
+1171,prepare,persiapkan
+1172,prepared,dipersiapkan
+1173,persiapan,persiapan
+1174,briefing,pengarahan
+1175,brief,pengarahan
+1176,debrief,evaluasi
+1177,evaluasii,evaluasi
+1178,meetingonline,rapat daring
+1179,meetup,pertemuan
+1180,gathering,pertemuan
+1181,workshop,lokakarya
+1182,bootcamp,pelatihan intensif
+1183,mentoring,pendampingan
+1184,coach,pelatih
+1185,coaching,pelatihan
+1186,leader,pemimpin
+1187,leadership,kepemimpinan
+1188,leaderku,pemimpin saya
+1189,mentor,pembimbing
+1190,mentee,peserta bimbingan
+1191,networking,membangun relasi
+1192,relasi,hubungan
+1193,koneksi,hubungan
+1194,circlebaru,lingkaran pertemanan baru
+1195,kolab,kolaborasi
+1196,collab,kolaborasi
+1197,kolaborasii,kolaborasi
+1198,partnership,kemitraan
+1199,partneran,bermitra
+1200,join,bergabung
+1201,joined,bergabung
+1202,joinus,bergabung dengan kami
+1203,leave,keluar
+1204,leftgroup,keluar grup
+1205,kick,keluarkan
+1206,kicked,dikeluarkan
+1207,banhammer,pemblokiran
+1208,muteall,bisukan semua
+1209,welcome,selamat datang
+1210,welkam,selamat datang
+1211,wellcome,selamat datang
+1212,wb,selamat datang kembali
+1213,welcomeback,selamat datang kembali
+1214,havefun,bersenang-senang
+1215,enjoy,nikmati
+1216,enjoyyy,nikmati
+1217,haveaniceday,semoga harimu menyenangkan
+1218,goodmorning,selamat pagi
+1219,goodnight,selamat malam
+1220,goodafternoon,selamat siang
+1221,goodevening,selamat sore
+1222,bye,selamat tinggal
+1223,byee,selamat tinggal
+1224,dadah,selamat tinggal
+1225,dadahh,selamat tinggal
+1226,seeuya,sampai jumpa
+1227,cu,sampai jumpa
+1228,cya,sampai jumpa
+1229,seeyou,sampai jumpa
+1230,ttyl,nanti kita bicara lagi
+1231,gn,selamat malam
+1232,gm,selamat pagi
+1233,ily,aku mencintaimu
+1234,ilysm,aku sangat mencintaimu
+1235,ilytoo,aku juga mencintaimu
+1236,xoxo,peluk dan cium
+1237,hug,peluk
+1238,virtualhug,peluk virtual
+1239,pelukjauh,peluk dari jauh
+1240,kiss,cium
+1241,ciumjauh,cium dari jauh
+1242,mwah,cium
+1243,luv,cinta
+1244,luvyou,mencintaimu
+1245,loveyou,mencintaimu
+1246,loveyoutoo,aku juga mencintaimu
+1247,missyou,merindukanmu
+1248,kangen,rindu
+1249,kangenn,rindu
+1250,kanget,rindu
+1251,rinduberat,sangat rindu
+1252,homesick,rindu rumah
+1253,homesickbanget,sangat rindu rumah
+1254,wishmeluck,doakan saya
+1255,prayforme,doakan saya
+1256,prayfor,doakan
+1257,aminin,aminkan
+1258,aamiiin,amin
+1259,masyaallahtabarakallah,masyaallah tabarakallah
+1260,jazakumullah,semoga Allah membalas kebaikan kalian
+1261,fiamanillah,dalam perlindungan Allah
+1262,husnuzon,berprasangka baik
+1263,suuzon,berprasangka buruk
+1264,istiqomah,konsisten dalam kebaikan
+1265,barakallahufiik,semoga Allah memberkahimu
+1266,masuksurga,masuk surga
+1267,tabayyun,klarifikasi
+1268,ukhuwah,persaudaraan
+1269,dakwah,menyampaikan ajaran
+1270,kajian,pengajian
+1271,ngaji,membaca Al-Qur'an
+1272,tadarus,membaca Al-Qur'an
+1273,tilawah,membaca Al-Qur'an
+1274,murajaah,mengulang hafalan
+1275,hafidz,penghafal Al-Qur'an
+1276,hafidzah,penghafal Al-Qur'an perempuan
+1277,ustad,ustaz
+1278,ustadz,ustaz
+1279,ustajah,ustazah
+1280,ustadzah,ustazah
+1281,kyai,kiai
+1282,gus,panggilan putra kiai
+1283,ning,panggilan putri kiai
+1284,abah,ayah
+1285,umi,ibu
+1286,abi,ayah
+1287,bunda,ibu
+1288,ayahanda,ayah
+1289,ibunda,ibu
+1290,mamih,ibu
+1291,papih,ayah
+1292,moms,ibu
+1293,dads,ayah
+1294,ortu,orang tua
+1295,bokap,ayah
+1296,nyokap,ibu
+1297,bokapnyokap,orang tua
+1298,emak,ibu
+1299,babeh,ayah
+1300,abeh,ayah
+1301,adek,adik
+1302,adikku,adik
+1303,kakakkk,kakak
+1304,kak,kakak
+1305,kakanda,kakak
+1306,abangku,abang
+1307,abangda,abang
+1308,aa,kakak laki-laki
+1309,teteh,kakak perempuan
+1310,ceu,kakak perempuan
+1311,mang,paman
+1312,kang,kakak laki-laki
+1313,cak,kakak laki-laki
+1314,nduk,anak perempuan
+1315,le,anak laki-laki
+1316,nak,anak
+1317,anakku,anak
+1318,bocah,anak
+1319,bocil,anak kecil
+1320,bocill,anak kecil
+1321,cung,angkat tangan
+1322,acungjempol,memberi apresiasi
+1323,tepuktangan,apresiasi
+1324,salut,hormat
+1325,respect,menghormati
+1326,respek,menghormati
+1327,respekk,menghormati
+1328,salute,menghormati
+1329,kudos,apresiasi
+1330,applause,tepuk tangan
+1331,tepukmeriah,tepuk tangan
+1332,standingovation,penghormatan
+1333,banggaaa,bangga
+1334,proud,bangga
+1335,proudofyou,bangga padamu
+1336,banggabanget,sangat bangga
+1337,terharu,haru
+1338,haruuu,haru
+1339,mewek,menangis
+1340,mewekbanget,menangis
+1341,nangis,menangis
+1342,nangiss,menangis
+1343,cry,menangis
+1344,crying,menangis
+1345,crybaby,cengeng
+1346,cengeng,mudah menangis
+1347,banjirmata,banyak menangis
+1348,airmata,air mata
+1349,terenyuh,haru
+1350,terpukau,kagum
+1351,speechless,tidak bisa berkata-kata
+1352,mindblown,sangat kagum
+1353,takjub,kagum
+1354,takjubbanget,sangat kagum
+1355,amazing,menakjubkan
+1356,awesome,luar biasa
+1357,fantastic,fantastis
+1358,incredible,luar biasa
+1359,wonderful,menakjubkan
+1360,beautiful,indah
+1361,handsome,tampan
+1362,pretty,cantik
+1363,cute,imut
+1364,cutie,imut
+1365,adorable,menggemaskan
+1366,sweet,manis
+1367,sweetbanget,sangat manis
+1368,kind,baik
+1369,humble,rendah hati
+1370,lowprofile,rendah hati
+1371,ramahh,ramah
+1372,friendly,ramah
+1373,friendlybanget,sangat ramah
+1374,care,peduli
+1375,carefull,hati-hati
+1376,carebanget,sangat peduli
+1377,pedulibanget,sangat peduli
+1378,baikbanget,sangat baik
+1379,baikhati,baik hati
+1380,kindhearted,baik hati
+1381,helpful,suka menolong
+1382,supportive,mendukung
+1383,support,dukungan
+1384,supportsystem,sistem pendukung
+1385,supportku,pendukung saya
+1386,teamwork,kerja sama
+1387,solid,kompak
+1388,solidbanget,sangat kompak
+1389,kompakk,kompak
+1390,kompakselalu,selalu kompak
+1391,bareng,bersama
+1392,barengan,bersama-sama
+1393,samasama,bersama-sama
+1394,rame,ramai
+1395,ramebanget,sangat ramai
+1396,heboh,ramai
+1397,hebohhh,ramai
+1398,pecahrame,sangat ramai
+1399,membludak,sangat banyak
+1400,membludakk,sangat banyak
+1401,fullteam,tim lengkap
+1402,fullhouse,penuh
+1403,fullbooked,penuh
+1404,soldouttotal,habis terjual
+1405,allin,sepenuhnya
+1406,gaspolll,sepenuhnya
+1407,maksimal,maksimal
+1408,maximal,maksimal
+1409,allout,sepenuh tenaga
+1410,push,dorong
+1411,pushterus,terus mendorong
+1412,semaksimalmungkin,sebaik mungkin
+1413,allthebest,semoga yang terbaik
+1414,bestwishes,doa terbaik
+1415,wishyouallthebest,semoga yang terbaik untukmu
+1416,goodjob,kerja bagus
+1417,greatjob,kerja bagus
+1418,nicejob,kerja bagus
+1419,wellplayed,bermain dengan baik
+1420,well done,dikerjakan dengan baik
+1421,kerenkali,sangat keren
+1422,mantapsekali,sangat mantap
+1423,luarbiasasekali,sangat luar biasa
+1424,jospol,sangat bagus
+1425,topcer,sangat bagus
+1426,topmarkotob,sangat bagus
+1427,mantapbetul,sangat mantap
+1428,mantuls,mantap
+1429,sipjiwa,baik
+1430,makjleb,sangat menyentuh
+1431,nusuk,menyentuh
+1432,nusukbanget,sangat menyentuh
+1433,deepbanget,sangat mendalam
+1434,relatebanget,sangat berhubungan
+1435,kenabanget,sangat sesuai
+1436,kena,sesuai
+1437,pasbanget,sangat sesuai
+1438,spoton,tepat
+1439,onpoint,tepat
+1440,akurat,tepat
+1441,presisi,tepat
+1442,sreg,cocok
+1443,cocokbanget,sangat cocok
+1444,klop,cocok
+1445,matching,cocok
+1446,chemistry,kecocokan
+1447,klik,cocok
+1448,nyambung,sesuai
+1449,sehati,satu hati
+1450,sefrekuensi,sepemikiran
+1451,vibes,suasana
+1452,goodvibes,suasana positif
+1453,badvibes,suasana negatif
+1454,positivevibes,suasana positif
+1455,vibesnyaenak,suasana nyaman
+1456,auranya,aura
+1457,aurabagus,aura positif
+1458,energinya,energi
+1459,positiveenergy,energi positif
+1460,negativeenergy,energi negatif
+1461,healingtipis,sedikit menenangkan diri
+1462,healingdulu,menenangkan diri dahulu
+1463,selfreward,menghargai diri
+1464,selflove,mencintai diri sendiri
+1465,selfcare,merawat diri
+1466,me time,waktu untuk diri sendiri
+1467,qualitytime,waktu berkualitas
+1468,worklifebalance,keseimbangan hidup dan kerja
+1469,produktif,produktif
+1470,produktiff,produktif
+1471,productive,produktif
+1472,reborn,terlahir kembali
+1473,glowup,perubahan menjadi lebih baik
+1474,glowing,bersinar
+1475,glowingbanget,sangat bersinar
+1476,upgrade diri,meningkatkan diri
+1477,improve,meningkatkan
+1478,improvement,peningkatan
+1479,levelup,naik tingkat
+1480,naikkelas,meningkat
+1481,nextlevel,tingkat berikutnya
+1482,goal,tujuan
+1483,goals,tujuan
+1484,goalsbanget,sangat ideal
+1485,targetku,target saya
+1486,milestone,tonggak pencapaian
+1487,achievement,pencapaian
+1488,achieve,mencapai
+1489,accomplish,menyelesaikan
+1490,success,sukses
+1491,successful,berhasil
+1492,suksess,sukses
+1493,berhasilbanget,sangat berhasil
+1494,failure,kegagalan
+1495,gagalmoveon,belum melupakan masa lalu
+1496,tryagain,coba lagi
+1497,nevergiveup,jangan menyerah
+1498,keepgoing,terus melangkah
+1499,semangatterus,tetap semangat
+1500,pantangmenyerah,tidak mudah menyerah
+1501,gwsbro,lekas sembuh
+1502,gwsbestie,lekas sembuh
+1503,otwkerja,sedang menuju tempat kerja
+1504,otwkampus,sedang menuju kampus
+1505,otwkantor,sedang menuju kantor
+1506,otwrumah,sedang menuju rumah
+1507,otwsekolah,sedang menuju sekolah
+1508,otwmasjid,sedang menuju masjid
+1509,otwgereja,sedang menuju gereja
+1510,otwmeeting,sedang menuju rapat
+1511,otwzoom,sedang menuju pertemuan daring
+1512,otwkuliah,sedang menuju kuliah
+1513,otwkelas,sedang menuju kelas
+1514,otwseminar,sedang menuju seminar
+1515,otwevent,sedang menuju acara
+1516,otwnongki,sedang menuju tempat berkumpul
+1517,otwngopi,sedang menuju tempat minum kopi
+1518,otwhealing,sedang menuju tempat berlibur
+1519,otwliburan,sedang menuju liburan
+1520,otwgaskeun,sedang dalam perjalanan
+1521,mampirbro,singgah
+1522,mampirdulu,singgah dahulu
+1523,melipir,menepi
+1524,minggir,menepi
+1525,ngider,berkeliling
+1526,muter2,berkeliling
+1527,keluyuran,berjalan-jalan
+1528,blusukan,berkunjung
+1529,ngabuburit,menunggu waktu berbuka
+1530,bukber,buka bersama
+1531,sahur,makan sebelum subuh
+1532,sahurr,sahur
+1533,tarawih,salat tarawih
+1534,taraweh,salat tarawih
+1535,bukpuasa,buka puasa
+1536,puasaaa,puasa
+1537,ramadhan,Ramadan
+1538,ramadan,Ramadan
+1539,lebaran,Idulfitri
+1540,ied,Idulfitri
+1541,minalaidin,mohon maaf lahir batin
+1542,halalbihalal,silaturahmi Idulfitri
+1543,mudik,pulang kampung
+1544,balikmudik,kembali dari kampung
+1545,openhouse,acara terbuka
+1546,silaturahmi,bersilaturahmi
+1547,halalbi,halalbihalal
+1548,takbiran,mengumandangkan takbir
+1549,qurban,kurban
+1550,kurban,kurban
+1551,iduladha,Iduladha
+1552,iduladha,Iduladha
+1553,haji,ibadah haji
+1554,umroh,umrah
+1555,umrah,umrah
+1556,berkahhh,berkah
+1557,rezeki,rezeki
+1558,rezekii,rezeki
+1559,rezekianaksoleh,rezeki
+1560,cuansyariah,keuntungan
+1561,magerpol,sangat malas bergerak
+1562,magerakut,malas bergerak
+1563,magermax,sangat malas
+1564,rebahanmulu,terus berbaring
+1565,rebahandulu,berbaring dahulu
+1566,kaumrebahan,orang yang suka rebahan
+1567,kaummager,orang yang malas bergerak
+1568,kaumgabut,orang yang tidak ada kegiatan
+1569,gabutabis,sangat tidak ada kegiatan
+1570,gabutparah,sangat tidak ada kegiatan
+1571,nongkiyuk,ayo berkumpul
+1572,nongkrongyuk,ayo berkumpul
+1573,ngab,abang
+1574,ngabs,abang
+1575,ngabers,abang
+1576,sobatmiskin,orang kurang mampu
+1577,sobatkaya,orang kaya
+1578,sobatambyar,orang yang sedang sedih
+1579,sobathealing,orang yang sedang berlibur
+1580,sobatkampus,teman kampus
+1581,sobatonline,teman daring
+1582,sobatviral,orang yang viral
+1583,sobatreceh,orang yang lucu
+1584,sobatdrama,orang yang suka drama
+1585,sobatbucin,orang yang sedang jatuh cinta
+1586,bestieku,sahabat saya
+1587,bestieonline,sahabat daring
+1588,bestiecantik,sahabat cantik
+1589,bestieganteng,sahabat tampan
+1590,bestieselalu,sahabat selamanya
+1591,temansetia,teman yang setia
+1592,temansejati,teman sejati
+1593,sahabatsejati,sahabat sejati
+1594,squadgoals,kelompok ideal
+1595,circlesehat,lingkaran pertemanan yang baik
+1596,circletoxic,lingkaran pertemanan buruk
+1597,innerpeace,kedamaian batin
+1598,hepihepi,bahagia
+1599,senengpol,sangat senang
+1600,happyending,akhir yang bahagia
+1601,badmood,suasana hati buruk
+1602,moodbooster,peningkat suasana hati
+1603,moodbanget,sesuai suasana hati
+1604,goodmood,suasana hati baik
+1605,moody,mudah berubah suasana hati
+1606,badday,hari yang buruk
+1607,goodday,hari yang baik
+1608,mondayblues,sedih di hari Senin
+1609,weekend,akhir pekan
+1610,weekendvibes,suasana akhir pekan
+1611,weekday,hari kerja
+1612,liburnasional,hari libur nasional
+1613,cutibersama,hari cuti bersama
+1614,cutiii,cuti
+1615,izin,permohonan izin
+1616,izindulu,meminta izin terlebih dahulu
+1617,permisi,minta izin
+1618,numpanglewat,permisi
+1619,puntenn,permisi
+1620,monggomasuk,silakan masuk
+1621,silahkanduduk,silakan duduk
+1622,silahkanmasuk,silakan masuk
+1623,monggoatuh,silakan
+1624,monggosantai,silakan bersantai
+1625,maklumya,harap dimaklumi
+1626,harapmaklum,harap dimaklumi
+1627,mohonmaaf,meminta maaf
+1628,maaflahirbatin,mohon maaf lahir dan batin
+1629,ampunbang,ampun
+1630,ampunsepuh,ampun
+1631,sungkeman,menghormati orang tua
+1632,sowan,berkunjung
+1633,nyamperin,mengunjungi
+1634,mainkerumah,berkunjung ke rumah
+1635,bertamu,mengunjungi
+1636,nginep,menginap
+1637,nginepp,menginap
+1638,ngineplama,menginap lama
+1639,kosan,tempat indekos
+1640,anakrantau,perantau
+1641,perantauan,tempat merantau
+1642,rantaupeople,perantau
+1643,rantauvibes,suasana merantau
+1644,homesicklagi,sedang rindu rumah
+1645,anakkost,anak indekos
+1646,anakkos,anak indekos
+1647,ngekos,tinggal di indekos
+1648,kostan,tempat indekos
+1649,kost,tempat indekos
+1650,kontrakan,rumah sewa
+1651,rumahpetak,rumah kecil
+1652,rumahidaman,rumah impian
+1653,rumahku,rumah saya
+1654,kamarku,kamar saya
+1655,kamarkost,kamar indekos
+1656,kamarberantakan,kamar tidak rapi
+1657,springcleaning,bersih-bersih menyeluruh
+1658,bersihbersih,membersihkan
+1659,beresberes,merapikan
+1660,rapiinn,merapikan
+1661,nyapu,menyapu
+1662,ngepel,mengepel
+1663,nyucii,mencuci
+1664,nyetrika,menyetrika
+1665,masakdulu,memasak dahulu
+1666,masaksendiri,memasak sendiri
+1667,anakrumahan,orang yang suka di rumah
+1668,homiebody,orang rumahan
+1669,homieperson,orang yang nyaman di rumah
+1670,healingkerumah,beristirahat di rumah
+1671,masakanrumah,makanan rumahan
+1672,makanbareng,makan bersama
+1673,makansiang,makan siang
+1674,makansore,makan sore
+1675,makantengahmalam,makan tengah malam
+1676,midnightsnack,camilan tengah malam
+1677,cemilcemil,makan camilan
+1678,jajanjajan,membeli makanan ringan
+1679,kulineran,wisata kuliner
+1680,jastip,jasa titip
+1681,jastipan,jasa titip
+1682,titipdong,tolong titipkan
+1683,nitipoleholeh,meminta oleh-oleh
+1684,oleholeh,buah tangan
+1685,oleholehnya,buah tangan
+1686,traveldiary,catatan perjalanan
+1687,backpacker,wisatawan hemat
+1688,tripbareng,perjalanan bersama
+1689,roadtrip,perjalanan darat
+1690,camping,berkemah
+1691,glamping,berkemah mewah
+1692,sunmori,berkendara pagi hari
+1693,nightride,berkendara malam
+1694,touring,perjalanan kendaraan
+1695,motoran,berkendara motor
+1696,gowes,bersepeda
+1697,sepedahan,bersepeda
+1698,jogging,lari santai
+1699,workout,berolahraga
+1700,gym,pusat kebugaran
+1701,ngegym,berolahraga di pusat kebugaran
+1702,pushup,latihan tekan
+1703,situp,latihan perut
+1704,cardio,latihan jantung
+1705,bulking,menambah massa tubuh
+1706,cutting,mengurangi lemak tubuh
+1707,diet,pola makan
+1708,dietketat,pola makan ketat
+1709,cheatday,hari bebas diet
+1710,healthyfood,makanan sehat
+1711,junkfood,makanan tidak sehat
+1712,fastfood,makanan cepat saji
+1713,makanenak,makanan lezat
+1714,maknyoss,sangat enak
+1715,enakbanget,sangat enak
+1716,lezatos,lezat
+1717,yummy,lezat
+1718,yummyy,lezat
+1719,foodie,pecinta makanan
+1720,anakjajan,orang yang suka jajan
+1721,nongkicafe,berkumpul di kafe
+1722,kopidulu,minum kopi dahulu
+1723,tehtarik,teh tarik
+1724,bobalover,pecinta boba
+1725,eskopisusu,es kopi susu
+1726,eskopi,es kopi
+1727,ngopiskuy,ayo minum kopi
+1728,cafedate,bertemu di kafe
+1729,studydate,belajar bersama
+1730,studytime,waktu belajar
+1731,belajardulu,belajar dahulu
+1732,belajaryuk,ayo belajar
+1733,nugas,mengerjakan tugas
+1734,nugass,mengerjakan tugas
+1735,deadline,batas waktu
+1736,deadliner,orang yang dikejar tenggat
+1737,deadlinemelekat,banyak tenggat waktu
+1738,skripsian,mengerjakan skripsi
+1739,tesis,tesis
+1740,disertasi,disertasi
+1741,sidangskripsi,sidang skripsi
+1742,sidangtesis,sidang tesis
+1743,sidangakhir,sidang akhir
+1744,wisudaaa,wisuda
+1745,cumlaude,cum laude
+1746,ipk,indeks prestasi kumulatif
+1747,semesterakhir,semester terakhir
+1748,maba,mahasiswa baru
+1749,camaba,calon mahasiswa baru
+1750,ospek,orientasi studi
+1751,kating,kakak tingkat
+1752,dosenkiller,dosen yang tegas
+1753,kaprodi,ketua program studi
+1754,rektorat,kantor rektor
+1755,kampusmerdeka,program Kampus Merdeka
+1756,mbkm,Merdeka Belajar Kampus Merdeka
+1757,magang,praktik kerja
+1758,internship,magang
+1759,anakmagang,peserta magang
+1760,freshgraduate,lulusan baru
+1761,jobseeker,pencari kerja
+1762,loker,lowongan kerja
+1763,walkininterview,wawancara langsung
+1764,hrd,sumber daya manusia
+1765,rekruter,perekrut
+1766,headhunter,pencari talenta
+1767,kerjakeras,bekerja keras
+1768,kerjacerdas,bekerja cerdas
+1769,kantoran,pegawai kantor
+1770,wfh,bekerja dari rumah
+1771,wfo,bekerja dari kantor
+1772,hybrid,gabungan daring dan luring
+1773,overtime,lembur
+1774,lemburr,lembur
+1775,capekkerja,lelah bekerja
+1776,burnoutkerja,kelelahan bekerja
+1777,resign,mengundurkan diri
+1778,phk,pemutusan hubungan kerja
+1779,gajian,menerima gaji
+1780,payday,hari gajian
+1781,thr,tunjangan hari raya
+1782,bonusakhirtahun,bonus akhir tahun
+1783,naikgaji,kenaikan gaji
+1784,promosi,kenaikan jabatan
+1785,naikjabatan,promosi
+1786,bosku,atasan saya
+1787,bossman,atasan
+1788,pakbosku,atasan
+1789,anakbuah,bawahan
+1790,timsolid,tim yang kompak
+1791,kantorpusat,kantor utama
+1792,cabang,kantor cabang
+1793,startup,perusahaan rintisan
+1794,founder,pendiri
+1795,cofounder,pendiri bersama
+1796,ceo,kepala eksekutif
+1797,cto,kepala teknologi
+1798,cfo,kepala keuangan
+1799,coo,kepala operasional
+1800,cmo,kepala pemasaran
+1801,developer,pengembang
+1802,programmer,pemrogram
+1803,coder,pemrogram
+1804,ngoding,memrogram
+1805,debugging,menelusuri kesalahan
+1806,deploy,menerapkan
+1807,serverdown,server tidak aktif
+1808,backend,bagian belakang sistem
+1809,frontend,bagian depan sistem
+1810,fullstack,pengembang menyeluruh
+1811,database,basis data
+1812,bigdata,data besar
+1813,machinelearning,pembelajaran mesin
+1814,deeplearning,pembelajaran mendalam
+1815,ai,kecerdasan buatan
+1816,chatbot,bot percakapan
+1817,prompt,perintah masukan
+1818,prompting,memberikan perintah
+1819,cloud,komputasi awan
+1820,opensource,sumber terbuka
+1821,github,repositori kode
+1822,gitlab,repositori kode
+1823,colab,Google Colaboratory
+1824,python,bahasa pemrograman Python
+1825,javascript,bahasa pemrograman JavaScript
+1826,sql,bahasa kueri terstruktur
+1827,api,antarmuka pemrograman aplikasi
+1828,sdk,kit pengembangan perangkat lunak
+1829,iot,internet untuk segala
+1830,blockchain,rantai blok
+1831,crypto,mata uang kripto
+1832,bitcoin,Bitcoin
+1833,ethereum,Ethereum
+1834,nft,token yang tidak dapat dipertukarkan
+1835,trading,perdagangan
+1836,daytrading,perdagangan harian
+1837,invest,berinvestasi
+1838,investasi,penanaman modal
+1839,saham,saham
+1840,obligasi,obligasi
+1841,reksadana,reksa dana
+1842,emasdigital,emas digital
+1843,cuanterus,terus mendapatkan keuntungan
+1844,financialfreedom,kebebasan finansial
+1845,passiveincome,pendapatan pasif
+1846,sidehustle,pekerjaan sampingan
+1847,bisnisonline,bisnis daring
+1848,jualanonline,berjualan daring
+1849,dropship,penjualan tanpa stok
+1850,affiliate,afiliasi
+1851,affiliateku,afiliasi saya
+1852,contentcreator,pembuat konten
+1853,ugc,konten buatan pengguna
+1854,endorse,dukungan promosi
+1855,endorsement,promosi berbayar
+1856,brandambassador,duta merek
+1857,branding,pencitraan merek
+1858,personalbranding,pencitraan pribadi
+1859,digitalmarketing,pemasaran digital
+1860,seo,optimasi mesin pencari
+1861,sem,pemasaran mesin pencari
+1862,ads,iklan
+1863,copywriting,penulisan pemasaran
+1864,landingpage,halaman tujuan
+1865,funnel,corong pemasaran
+1866,closing,penutupan penjualan
+1867,closingdeal,menyelesaikan kesepakatan
+1868,deal,kesepakatan
+1869,dealbanget,sepakat
+1870,fixdeal,kesepakatan pasti
+1871,gasjualan,mulai berjualan
+1872,jualanlaku,penjualan berhasil
+1873,pecahrekor,memecahkan rekor
+1874,pecahtelur,mendapat hasil pertama
+1875,firstsalary,gaji pertama
+1876,firstincome,pendapatan pertama
+1877,firstclient,klien pertama
+1878,achievementunlocked,pencapaian terbuka
+1879,milestonebaru,tonggak baru
+1880,targettercapai,target tercapai
+1881,wishlistterwujud,keinginan tercapai
+1882,dreamcometrue,mimpi menjadi nyata
+1883,manifesting,memvisualisasikan harapan
+1884,manifest,harapan
+1885,lawofattraction,hukum tarik-menarik
+1886,positiveaffirmation,afirmasi positif
+1887,affirmation,afirmasi
+1888,journaling,menulis jurnal
+1889,journal,catatan harian
+1890,bucketlist,daftar keinginan
+1891,visionboard,papan visi
+1892,lifegoals,tujuan hidup
+1893,dreambig,bermimpi besar
+1894,smallsteps,langkah kecil
+1895,oneday,suatu hari nanti
+1896,soon,segera
+1897,comingsoon,segera hadir
+1898,staytuned,tetap ikuti
+1899,tobecountinued,akan dilanjutkan
+1900,tbc,akan dilanjutkan
+1901,throwback,kilas balik
+1902,flashback,kilas balik
+1903,nostalgia,kenangan masa lalu
+1904,jamanold,zaman dahulu
+1905,jamannow,zaman sekarang
+1906,oldschool,gaya lama
+1907,newnormal,normal baru
+1908,newchapter,babak baru
+1909,freshstart,awal baru
+1910,moveforward,melangkah maju
+1911,turningpoint,titik balik
+1912,lifelesson,pelajaran hidup
+1913,lessonlearned,pelajaran yang dipetik
+1914,growthmindset,pola pikir berkembang
+1915,mindsetbaru,pola pikir baru
+1916,openmind,berpikiran terbuka
+1917,broadminded,berwawasan luas
+1918,thinkpositive,berpikir positif
+1919,stayhumble,tetap rendah hati
+1920,stayhungry,tetap bersemangat
+1921,stayfocused,tetap fokus
+1922,keeplearning,terus belajar
+1923,neverstoplearning,jangan berhenti belajar
+1924,belajarseumurhidup,belajar sepanjang hayat
+1925,upgradeyourself,tingkatkan dirimu
+1926,betteryou,dirimu yang lebih baik
+1927,versionterbaik,versi terbaik
+1928,berproses,sedang berkembang
+1929,progress,kemajuan
+1930,progressnotperfection,kemajuan lebih penting daripada kesempurnaan
+1931,selangkahlebihmaju,lebih maju
+1932,naiklevel,naik tingkat
+1933,levelupterus,terus naik tingkat
+1934,keepitup,pertahankan
+1935,yougotthis,kamu pasti bisa
+1936,semangatpagi,tetap semangat
+1937,pantangmundur,tidak mundur
+1938,pejuangskripsi,orang yang mengerjakan skripsi
+1939,pejuangcuan,orang yang mencari keuntungan
+1940,pejuangbeasiswa,orang yang mencari beasiswa
+1941,pejuangkampus,orang yang berjuang di kampus
+1942,pejuangloker,orang yang mencari pekerjaan
+1943,pejuangsubuh,orang yang rajin bangun subuh
+1944,pejuanghalal,orang yang mencari pasangan halal
+1945,pejuangmimpi,orang yang mengejar mimpi
+1946,pejuangkeluarga,orang yang berjuang untuk keluarga
+1947,pejuanghidup,orang yang berjuang dalam hidup
+1948,pejuangmasa depan,orang yang berjuang untuk masa depan
+1949,semuapastiindahpadawaktunya,semua akan indah pada waktunya
+1950,tetapsemangat,tetap semangat
+1951,jangankendor,jangan menyerah
+1952,terusberjuang,terus berjuang
+1953,selalubersyukur,selalu bersyukur
+1954,janganlupabahagia,ingat untuk bahagia
+1955,nikmatijalannya,nikmati prosesnya
+1956,tetapwaras,tetap sehat mental
+1957,waras,sehat mental
+1958,sadarbro,sadarlah
+1959,wakeupuk,bangunlah
+1960,openyoureyes,bukalah matamu
+1961,mindyourbusiness,urus urusanmu sendiri
+1962,nohate,tanpa kebencian
+1963,peace,damai
+1964,peaceout,selamat tinggal
+1965,spreadlove,sebarkan cinta
+1966,bebek,buruk (slang tertentu)
+1967,recehabis,sangat lucu
+1968,gokilsih,sangat luar biasa
+1969,legendary,legendaris
+1970,epicmoment,momen luar biasa
+1971,goldenmoment,momen berharga
+1972,momentoftruth,momen kebenaran
+1973,momenlangka,momen yang jarang terjadi
+1974,onceinalifetime,sekali seumur hidup
+1975,corememory,kenangan penting
+1976,memoryunlocked,kenangan terbuka
+1977,fotodump,unggahan banyak foto
+1978,dumpday,hari unggahan acak
+1979,ootd,gaya berpakaian hari ini
+1980,ootn,gaya berpakaian malam ini
+1981,grwm,bersiaplah bersamaku
+1982,asmr,respons sensorik meridian otonom
+1983,pov,sudut pandang
+1984,iykyk,"jika kamu tahu, kamu tahu"
+1985,tmi,terlalu banyak informasi
+1986,nsfw,tidak aman untuk dilihat di tempat kerja
+1987,sfw,aman untuk dilihat di tempat kerja
+1988,irl,di kehidupan nyata
+1989,imo,menurut saya
+1990,smh,menggelengkan kepala karena kecewa
+1991,fomo,takut ketinggalan
+1992,jomo,senang melewatkan sesuatu
+1993,doomscrolling,terus-menerus melihat berita buruk
+1994,brainrot,obsesi berlebihan
+1995,delulu,delusional
+1996,sigma,mandiri dan percaya diri
+1997,alpha,pemimpin
+1998,beta,pengikut
+1999,gigachad,orang yang sangat percaya diri
+2000,npc,karakter non-pemain
+2001,mainchar,tokoh utama
+2002,maincharacter,tokoh utama
+2003,sidequest,aktivitas sampingan
+2004,buff,peningkatan kemampuan
+2005,debuff,penurunan kemampuan
+2006,clutch,penyelamatan penting
+2007,ragequit,keluar karena marah
+2008,speedrun,menyelesaikan dengan cepat
+2009,oneshot,sekali serang
+2010,oneshoot,sekali serang
+2011,oneshootkill,sekali serang selesai
+2012,headhshot,tembakan kepala
+2013,headshot,tembakan kepala
+2014,revive,menghidupkan kembali
+2015,respawn,muncul kembali
+2016,loot,jarahan
+2017,looting,mengambil jarahan
+2018,skin,tampilan
+2019,battlepass,izin pertempuran
+2020,rankup,naik peringkat
+2021,derank,turun peringkat
+2022,hardcarry,membawa kemenangan
+2023,ezwin,menang mudah
+2024,ezgame,permainan mudah
+2025,protips,kiat ahli
+2026,tipsntrick,tips dan trik
+2027,nolep,tidak memiliki kehidupan sosial
+2028,nolife,tidak memiliki kehidupan sosial
+2029,wibu,penggemar budaya Jepang
+2030,wibuu,penggemar budaya Jepang
+2031,otaku,penggemar berat
+2032,anime,animasi Jepang
+2033,manga,komik Jepang
+2034,manhwa,komik Korea
+2035,manhua,komik Tiongkok
+2036,cosplay,berkostum karakter
+2037,cosplayer,pemeran karakter
+2038,waifu,karakter perempuan favorit
+2039,husbando,karakter laki-laki favorit
+2040,isekai,dunia lain
+2041,senpai,kakak tingkat
+2042,kouhai,adik tingkat
+2043,kawaii,imut
+2044,sugoi,hebat
+2045,baka,bodoh
+2046,yamete,berhenti
+2047,arigatou,terima kasih
+2048,ohayou,selamat pagi
+2049,oyasumi,selamat tidur
+2050,konnichiwa,selamat siang
+2051,konbanwa,selamat malam
+2052,sayonara,selamat tinggal
+2053,itadakimasu,selamat makan
+2054,daijoubu,tidak apa-apa
+2055,ganbatte,semangat
+2056,shinzou,jantung
+2057,nakama,teman
+2058,sensei,guru
+2059,oppa,kakak laki-laki
+2060,unni,kakak perempuan
+2061,hyung,kakak laki-laki
+2062,noona,kakak perempuan
+2063,saranghae,aku mencintaimu
+2064,gomawo,terima kasih
+2065,annyeong,halo
+2066,annyeonghaseyo,halo
+2067,daebak,luar biasa
+2068,jinjja,benarkah
+2069,aigoo,ya ampun
+2070,ottoke,bagaimana
+2071,fighting,semangat
+2072,chingu,teman
+2073,sunbae,senior
+2074,maknae,anggota termuda
+2075,visual,anggota paling menarik
+2076,comeback,kembali tampil
+2077,debut,penampilan perdana
+2078,lightstick,tongkat lampu
+2079,fanmeeting,pertemuan penggemar
+2080,fansign,acara tanda tangan
+2081,selca,swafoto
+2082,stanlist,daftar idola
+2083,biaslist,daftar idola favorit
+2084,ult,idola utama
+2085,ultbias,idola favorit utama
+2086,ship,menjodohkan
+2087,shipping,menjodohkan
+2088,otp,pasangan favorit
+2089,canon,resmi
+2090,fanfic,cerita penggemar
+2091,au,cerita alternatif
+2092,alternateuniverse,dunia alternatif
+2093,threadau,utas cerita alternatif
+2094,plottwist,alur tak terduga
+2095,spoiler,bocoran cerita
+2096,spoilerin,membocorkan
+2097,endingnya,akhir cerita
+2098,cliffhanger,akhir menggantung
+2099,bingewatch,menonton terus-menerus
+2100,marathonmovie,menonton maraton
+2101,movie,film
+2102,filmnya,film
+2103,bioskop,gedung pertunjukan film
+2104,nontonbareng,menonton bersama
+2105,nobar,menonton bersama
+2106,streamingmovie,menonton daring
+2107,series,serial
+2108,sitkom,komedi situasi
+2109,sitcom,komedi situasi
+2110,realityshow,acara realitas
+2111,talentshow,pertunjukan bakat
+2112,host,pembawa acara
+2113,mc,pembawa acara
+2114,gueststar,bintang tamu
+2115,perform,tampil
+2116,performance,penampilan
+2117,showtime,waktu pertunjukan
+2118,opening,pembukaan
+2119,closingceremony,penutupan
+2120,afterparty,acara setelahnya
+2121,euforia,kegembiraan
+2122,hype,antusiasme
+2123,hypebanget,sangat antusias
+2124,hypetrain,gelombang antusiasme
+2125,booming,sangat populer
+2126,rameparah,sangat ramai
+2127,pecahbangettt,sangat meriah
+2128,viralabis,sangat viral
+2129,meledak,sangat populer
+2130,pecahinternet,sangat viral
+2131,internetbreaking,memecahkan internet
+2132,netfamous,terkenal di internet
+2133,seleb,selebritas
+2134,publicfigure,tokoh publik
+2135,figurpublik,tokoh publik
+2136,artis,seniman
+2137,aktor,pemeran laki-laki
+2138,aktris,pemeran perempuan
+2139,idol,idola
+2140,idola,idola
+2141,legend,legenda
+2142,livinglegend,legenda hidup
+2143,iconic,ikonik
+2144,ikonikbanget,sangat ikonik
+2145,masterpiece,mahakarya
+2146,mahakaryaa,mahakarya
+2147,goated,terbaik sepanjang masa
+2148,goat,terbaik sepanjang masa
+2149,alltimefavorite,favorit sepanjang masa
+2150,fav,favorit
+2151,favsong,lagu favorit
+2152,favperson,orang favorit
+2153,favfood,makanan favorit
+2154,favplace,tempat favorit
+2155,favmoment,momen favorit
+2156,wishlistitem,barang yang diinginkan
+2157,musthave,harus dimiliki
+2158,musttry,harus dicoba
+2159,bucketlistku,daftar keinginan
+2160,goalshidup,tujuan hidup
+2161,lifepartner,pasangan hidup
+2162,soulmate,belahan jiwa
+2163,soulmateku,belahan jiwa saya
+2164,twinflame,pasangan jiwa
+2165,redflag,tanda bahaya
+2166,greenflag,tanda baik
+2167,beigeflag,tanda netral
+2168,toxicrelationship,hubungan yang buruk
+2169,healthyrelationship,hubungan yang sehat
+2170,lovebombing,memberi perhatian berlebihan
+2171,ghosting,menghilang tanpa kabar
+2172,breadcrumbing,memberi harapan sedikit demi sedikit
+2173,gaslighting,manipulasi psikologis
+2174,softlaunch,memperkenalkan secara halus
+2175,hardlaunch,memperkenalkan secara terbuka
+2176,situationship,hubungan tanpa kepastian
+2177,friendshipgoals,persahabatan ideal
+2178,couplegoals,pasangan ideal
+2179,relationshipgoals,hubungan ideal
+2180,longdistance,jarak jauh
+2181,ldr,hubungan jarak jauh
+2182,ldrkuat,hubungan jarak jauh yang kuat
+2183,longdistancerelationship,hubungan jarak jauh
+2184,staywithme,tetap bersamaku
+2185,dontleave,jangan pergi
+2186,trustissue,masalah kepercayaan
+2187,trustissues,masalah kepercayaan
+2188,healingera,masa pemulihan
+2189,villainera,masa menjadi antagonis
+2190,glowupera,masa berkembang
+2191,softgirl,perempuan lembut
+2192,softboy,laki-laki lembut
+2193,coquette,gaya feminin
+2194,oldmoney,gaya klasik mewah
+2195,cleanlook,penampilan bersih
+2196,minimalist,minimalis
+2197,maximalist,maksimalis
+2198,earthtone,warna bumi
+2199,monochrome,monokrom
+2200,aesthetic,estetis
+2201,aestheticbanget,sangat estetis
+2202,estetik,estetis
+2203,estetikparah,sangat estetis
+2204,minimalisbanget,minimalis
+2205,vintage,bergaya lama
+2206,retro,bergaya klasik
+2207,classic,klasik
+2208,timeless,tak lekang oleh waktu
+2209,fashionable,modis
+2210,fashionista,pecinta mode
+2211,fashionweek,pekan mode
+2212,catwalk,peragaan busana
+2213,runway,lintasan peragaan
+2214,outfitcheck,pemeriksaan pakaian
+2215,fitcheck,pemeriksaan penampilan
+2216,mixandmatch,padupadan
+2217,styleinspo,inspirasi gaya
+2218,inspo,inspirasi
+2219,lookbook,katalog gaya
+2220,capsulewardrobe,lemari pakaian minimalis
+2221,thrift,barang bekas berkualitas
+2222,thrifting,berbelanja barang bekas
+2223,thriftshop,toko barang bekas
+2224,preloved,barang bekas layak pakai
+2225,prelove,barang bekas layak pakai
+2226,secondhand,barang bekas
+2227,brandnew,barang baru
+2228,newarrival,produk baru
+2229,newcollection,koleksi baru
+2230,limitedstock,stok terbatas
+2231,restocksoon,segera tersedia kembali
+2232,checkoutnow,beli sekarang
+2233,buy1get1,beli satu gratis satu
+2234,flashsale,penjualan kilat
+2235,bigsale,diskon besar
+2236,harbolnas,hari belanja nasional
+2237,promoakhirbulan,promosi akhir bulan
+2238,diskongede,diskon besar
+2239,murahmeriahbanget,sangat murah
+2240,hematbanget,sangat hemat
+2241,iritmode,mode hemat
+2242,saver,penghemat
+2243,spender,pengeluar uang
+2244,borosbanget,sangat boros
+2245,financialplanning,perencanaan keuangan
+2246,budgeting,penganggaran
+2247,budgettracker,pelacak anggaran
+2248,cashflow,arus kas
+2249,financialliteracy,literasi keuangan
+2250,financialgoals,tujuan keuangan
+2251,nabung,menabung
+2252,nabungg,menabung
+2253,nabungdulu,menabung dahulu
+2254,nabungyuk,ayo menabung
+2255,tabunganmasa depan,tabungan masa depan
+2256,celengan,tempat menabung
+2257,investyuk,ayo berinvestasi
+2258,dividen,pembagian keuntungan
+2259,capitalgain,keuntungan modal
+2260,cutloss,mengurangi kerugian
+2261,takeprofit,mengambil keuntungan
+2262,hold,tahan
+2263,hodl,tahan aset
+2264,bullish,optimistis
+2265,bearish,pesimistis
+2266,pump,kenaikan cepat
+2267,dump,penurunan cepat
+2268,pumpanddump,manipulasi harga
+2269,allincrypto,berinvestasi penuh di kripto
+2270,cuanmax,keuntungan maksimal
+2271,fomoinvest,takut tertinggal investasi
+2272,smartmoney,investor besar
+2273,retailinvestor,investor individu
+2274,bandar,pengendali pasar
+2275,gorengan,saham spekulatif
+2276,analisasaham,analisis saham
+2277,technicalanalysis,analisis teknikal
+2278,fundamentalanalysis,analisis fundamental
+2279,supportarea,area dukungan
+2280,resistance,area hambatan
+2281,breakout,menembus batas
+2282,breakdown,penurunan tajam
+2283,sideways,bergerak datar
+2284,uptrend,tren naik
+2285,downtrend,tren turun
+2286,cuanterusss,selalu untung
+2287,marketcap,kapitalisasi pasar
+2288,watchlist,daftar pantauan
+2289,entrypoint,titik masuk
+2290,exitpoint,titik keluar
+2291,scalping,perdagangan cepat
+2292,swingtrade,perdagangan jangka pendek
+2293,longterm,jangka panjang
+2294,shortterm,jangka pendek
+2295,diversifikasi,penyebaran investasi
+2296,riskmanagement,manajemen risiko
+2297,cuanjalanan,perjalanan menuju keuntungan
+2298,sultanmuda,orang kaya muda
+2299,anakmuda sukses,pemuda sukses
+2300,generasiemas,generasi unggul
+2301,genz,Generasi Z
+2302,genalpha,Generasi Alpha
+2303,millennial,generasi milenial
+2304,boomer,generasi boomer
+2305,okboomer,baiklah generasi boomer
+2306,anaksenja,pecinta suasana senja
+2307,anakpantai,pecinta pantai
+2308,anakgunung,pecinta gunung
+2309,anakkopi,pecinta kopi
+2310,anakmotor,pecinta motor
+2311,anaksenjaa,pecinta suasana senja
+2312,anakindigo,orang dengan intuisi kuat
+2313,indigo,orang dengan intuisi kuat
+2314,spiritualjourney,perjalanan spiritual
+2315,manifestasi,perwujudan harapan
+2316,moonphase,fase bulan
+2317,zodiac,zodiak
+2318,horoscope,horoskop
+2319,shio,shio
+2320,ramalan,prediksi
+2321,tarot,tarot
+2322,tarotreading,pembacaan tarot
+2323,healingenergy,energi penyembuhan
+2324,positiveaura,aura positif
+2325,negativeaura,aura negatif
+2326,chakras,cakra
+2327,meditasi,meditasi
+2328,meditation,meditasi
+2329,mindfulness,kesadaran penuh
+2330,selfhealing,pemulihan diri
+2331,journalingtime,waktu menulis jurnal
+2332,gratitude,rasa syukur
+2333,gratitudejournal,jurnal syukur
+2334,blessed,diberkahi
+2335,soblessed,sangat diberkahi
+2336,feelingblessed,merasa diberkahi
+2337,thankful,bersyukur
+2338,grateful,bersyukur
+2339,gratefulheart,hati yang bersyukur
+2340,bersyukurterus,selalu bersyukur
+2341,rewind2025,kilas balik 2025
+2342,yearinreview,kilas balik tahunan
+2343,monthlyrecap,ringkasan bulanan
+2344,weeklyrecap,ringkasan mingguan
+2345,dailyvlog,video harian
+2346,vlogging,membuat video blog
+2347,vlogger,pembuat video blog
+2348,minivlog,video blog singkat
+2349,dayinmylife,sehari dalam hidupku
+2350,getreadywithme,bersiaplah bersamaku
+2351,unfiltered,tanpa penyaringan
+2352,nofilter,tanpa filter
+2353,filterinstagram,filter Instagram
+2354,beautyfilter,filter kecantikan
+2355,faceapp,aplikasi wajah
+2356,editan,hasil suntingan
+2357,editdulu,sunting dahulu
+2358,preset,pengaturan awal
+2359,presetlr,pengaturan Lightroom
+2360,lightroom,Adobe Lightroom
+2361,photoshop,Adobe Photoshop
+2362,canva,Canva
+2363,capcut,CapCut
+2364,vneditor,VN Editor
+2365,premierepro,Adobe Premiere Pro
+2366,aftereffects,Adobe After Effects
+2367,videography,videografi
+2368,photography,fotografi
+2369,photographer,fotografer
+2370,videographer,videografer
+2371,cinematic,sinematik
+2372,cinematicshot,pengambilan gambar sinematik
+2373,broll,gambar pendukung
+2374,timelapse,selang waktu
+2375,hyperlapse,selang waktu cepat
+2376,slowmo,gerak lambat
+2377,slowmotion,gerak lambat
+2378,transition,transisi
+2379,transitiongoals,transisi yang bagus
+2380,voiceover,pengisi suara
+2381,dub,sulih suara
+2382,subtitle,teks terjemahan
+2383,cc,teks tertutup
+2384,thumbnail,gambar mini
+2385,clickbait,umpan klik
+2386,hook,pembuka menarik
+2387,storytelling,bercerita
+2388,engagement,keterlibatan
+2389,engagementrate,tingkat keterlibatan
+2390,reach,jangkauan
+2391,impression,tayangan
+2392,analytics,analitik
+2393,insight,wawasan
+2394,organicreach,jangkauan organik
+2395,boostpost,tingkatkan unggahan
+2396,adsmanager,pengelola iklan
+2397,campaign,kampanye
+2398,conversion,konversi
+2399,leadgeneration,pengumpulan prospek
+2400,calltoaction,ajakan bertindak
+2401,cta,ajakan bertindak
+2402,lead,calon pelanggan
+2403,prospect,prospek
+2404,conversionrate,tingkat konversi
+2405,roi,pengembalian investasi
+2406,roas,pengembalian belanja iklan
+2407,kpi,indikator kinerja utama
+2408,okr,sasaran dan hasil utama
+2409,dashboard,dasbor
+2410,reporting,pelaporan
+2411,reportcard,laporan hasil
+2412,datadriven,berbasis data
+2413,insightful,penuh wawasan
+2414,benchmark,tolok ukur
+2415,brainstorm,curah pendapat
+2416,brainstorming,curah pendapat
+2417,mindmapping,pemetaan pikiran
+2418,roadmap,peta jalan
+2419,timeline,linimasa
+2420,timelineproject,linimasa proyek
+2421,milestoneproject,tonggak proyek
+2422,sprint,percepatan kerja
+2423,scrum,kerangka kerja scrum
+2424,agile,lincah
+2425,kanban,kanban
+2426,workflow,alur kerja
+2427,workload,beban kerja
+2428,multitasking,mengerjakan banyak hal
+2429,deepwork,kerja mendalam
+2430,focusmode,mode fokus
+2431,pomodoro,teknik pomodoro
+2432,timemanagement,manajemen waktu
+2433,prioritas,prioritas
+2434,to-do-list,daftar tugas
+2435,todolist,daftar tugas
+2436,checklist,daftar periksa
+2437,reminder,pengingat
+2438,notetaking,mencatat
+2439,notes,catatan
+2440,stickynotes,catatan tempel
+2441,workspace,ruang kerja
+2442,coworking,ruang kerja bersama
+2443,desksetup,pengaturan meja kerja
+2444,setupgaming,pengaturan perangkat gim
+2445,workstation,stasiun kerja
+2446,productivity,produktivitas
+2447,productivevibes,suasana produktif
+2448,grind,bekerja keras
+2449,hustle,berjuang keras
+2450,hustleculture,budaya bekerja berlebihan
+2451,sideproject,proyek sampingan
+2452,passionproject,proyek yang disukai
+2453,solopreneur,wirausaha mandiri
+2454,entrepreneur,wirausaha
+2455,entrepreneurship,kewirausahaan
+2456,businessowner,pemilik usaha
+2457,smallbusiness,usaha kecil
+2458,umkm,usaha mikro kecil dan menengah
+2459,franchise,waralaba
+2460,franchisor,pemberi waralaba
+2461,franchisee,penerima waralaba
+2462,marketplace,pasar daring
+2463,sellercenter,pusat penjual
+2464,merchant,pedagang
+2465,merchantpartner,mitra pedagang
+2466,pointofsale,titik penjualan
+2467,possystem,sistem penjualan
+2468,inventory,persediaan
+2469,stockopname,pencatatan stok
+2470,warehouse,gudang
+2471,supplychain,rantai pasok
+2472,logistics,logistik
+2473,fulfillment,pemenuhan pesanan
+2474,dropshipping,pengiriman tanpa stok
+2475,wholesale,grosir
+2476,retail,eceran
+2477,resellercommunity,komunitas penjual ulang
+2478,partnerbisnis,mitra bisnis
+2479,jointventure,usaha patungan
+2480,b2b,bisnis ke bisnis
+2481,b2c,bisnis ke konsumen
+2482,c2c,konsumen ke konsumen
+2483,startupfounder,pendiri perusahaan rintisan
+2484,pitching,presentasi bisnis
+2485,pitchdeck,presentasi bisnis
+2486,venturecapital,modal ventura
+2487,angelinvestor,investor malaikat
+2488,seedfunding,pendanaan awal
+2489,seriesa,pendanaan seri A
+2490,bootstrap,pendanaan mandiri
+2491,valuation,penilaian perusahaan
+2492,unicorn,perusahaan bernilai tinggi
+2493,decacorn,perusahaan bernilai sangat tinggi
+2494,exitstrategy,strategi keluar
+2495,acquisition,akuisisi
+2496,merger,penggabungan
+2497,ipo,penawaran saham perdana
+2498,go public,menjadi perusahaan terbuka
+2499,stakeholder,pemangku kepentingan
+2500,shareholder,pemegang saham
+2501,boardmeeting,rapat dewan
+2502,townhall,pertemuan seluruh anggota
+2503,allhands,rapat seluruh tim
+2504,onboarding,orientasi awal
+2505,offboarding,proses keluar
+2506,headhunting,pencarian talenta
+2507,talentpool,kumpulan talenta
+2508,talentacquisition,akuisisi talenta
+2509,employerbranding,citra perusahaan
+2510,companyculture,budaya perusahaan
+2511,workculture,budaya kerja
+2512,officevibes,suasana kantor
+2513,teamplayer,pemain tim
+2514,problemsolver,pemecah masalah
+2515,criticalthinking,berpikir kritis
+2516,decisionmaking,pengambilan keputusan
+2517,publicspeaking,berbicara di depan umum
+2518,communicationskills,kemampuan komunikasi
+2519,softskills,keterampilan lunak
+2520,hardskills,keterampilan teknis
+2521,skillissue,kurang keterampilan
+2522,skillup,meningkatkan keterampilan
+2523,upskilling,peningkatan keterampilan
+2524,reskilling,pelatihan ulang
+2525,lifelonglearning,belajar sepanjang hayat
+2526,microlearning,pembelajaran singkat
+2527,elearning,pembelajaran elektronik
+2528,mooc,kursus daring terbuka
+2529,webcourse,kursus daring
+2530,onlineclass,kelas daring
+2531,masterclass,kelas ahli
+2532,bootcampcoding,pelatihan pemrograman
+2533,certification,sertifikasi
+2534,certificate,sertifikat
+2535,sertif,sertifikat
+2536,sertifikasiinternasional,sertifikasi internasional
+2537,linkedin,LinkedIn
+2538,portofolio,portofolio
+2539,resume,ringkasan riwayat
+2540,cv,daftar riwayat hidup
+2541,coverletter,surat lamaran
+2542,interviewprep,persiapan wawancara
+2543,mockinterview,simulasi wawancara
+2544,salaryexpectation,ekspektasi gaji
+2545,offeringletter,surat penawaran kerja
+2546,contractsigning,penandatanganan kontrak
+2547,probation,masa percobaan
+2548,permanentemployee,pegawai tetap
+2549,freelancer,pekerja lepas
+2550,freelance,pekerjaan lepas
+2551,gigworker,pekerja lepas
+2552,remotejob,pekerjaan jarak jauh
+2553,digitalnomad,pekerja berpindah tempat
+2554,coworkingspace,ruang kerja bersama
+2555,workfromanywhere,bekerja dari mana saja
+2556,laptoplifestyle,gaya hidup bekerja dengan laptop
+2557,macbookuser,pengguna MacBook
+2558,windowsuser,pengguna Windows
+2559,androiduser,pengguna Android
+2560,iphoneuser,pengguna iPhone
+2561,techenthusiast,penggemar teknologi
+2562,gadgetlover,pecinta gawai
+2563,unboxtherapy,membuka dan mengulas produk
+2564,techreview,ulasan teknologi
+2565,benchmarktest,uji kinerja
+2566,fps,bingkai per detik
+2567,refresh rate,laju penyegaran
+2568,resolution,resolusi
+2569,4k,resolusi ultra tinggi
+2570,8k,resolusi sangat tinggi
+2571,ultrawide,layar ultra lebar
+2572,mechanicalkeyboard,papan ketik mekanis
+2573,wireless,nirkabel
+2574,bluetooth,Bluetooth
+2575,earbuds,penyuara telinga
+2576,headset,perangkat kepala
+2577,headphone,fon kepala
+2578,smartwatch,jam tangan pintar
+2579,wearable,perangkat yang dikenakan
+2580,smarthome,rumah pintar
+2581,smartspeaker,pengeras suara pintar
+2582,assistantai,asisten kecerdasan buatan
+2583,genai,kecerdasan buatan generatif
+2584,llm,model bahasa besar
+2585,rag,pembuatan dengan pengambilan data
+2586,finetuning,penyesuaian model
+2587,tokenization,tokenisasi
+2588,embedding,penyematan
+2589,sentimentanalysis,analisis sentimen
+2590,nlp,pemrosesan bahasa alami
+2591,computervision,visi komputer
+2592,recommendationsystem,sistem rekomendasi
+2593,predictivemodeling,pemodelan prediktif
+2594,datascience,ilmu data
+2595,dataanalyst,analis data
+2596,datascientist,ilmuwan data
+2597,dataengineer,insinyur data
+2598,businessintelligence,intelijen bisnis
+2599,dashboarding,pembuatan dasbor
+2600,datavisualization,visualisasi data
+2601,powerbi,Power BI
+2602,tableau,Tableau
+2603,lookerstudio,Looker Studio
+2604,excel,Microsoft Excel
+2605,spreadsheet,lembar kerja
+2606,csv,nilai dipisahkan koma
+2607,xlsx,berkas Excel
+2608,dataset,kumpulan data
+2609,datamining,penambangan data
+2610,datacleaning,pembersihan data
+2611,preprocessing,pra-pemrosesan
+2612,featureengineering,rekayasa fitur
+2613,trainset,data latih
+2614,testset,data uji
+2615,validationset,data validasi
+2616,crossvalidation,validasi silang
+2617,gridsearch,pencarian grid
+2618,hyperparameter,hiperparameter
+2619,tuning,penyesuaian
+2620,accuracy,akurasi
+2621,precision,presisi
+2622,recall,cakupan
+2623,f1score,skor F1
+2624,confusionmatrix,matriks kebingungan
+2625,rocauc,area di bawah kurva ROC
+2626,classificationreport,laporan klasifikasi
+2627,imbalance,ketidakseimbangan
+2628,smote,teknik penyeimbangan data
+2629,undersampling,pengurangan sampel
+2630,oversampling,penambahan sampel
+2631,tokenizer,pemecah token
+2632,stemming,stemming
+2633,lemmatization,lematisasi
+2634,stopword,kata henti
+2635,casefolding,pelipatan huruf
+2636,cleantext,pembersihan teks
+2637,normalization,normalisasi
+2638,tfidf,TF-IDF
+2639,word2vec,Word2Vec
+2640,fasttext,FastText
+2641,doc2vec,Doc2Vec
+2642,bert,BERT
+2643,indobert,IndoBERT
+2644,indobertweet,IndoBERTweet
+2645,roberta,RoBERTa
+2646,xlmroberta,XLM-RoBERTa
+2647,svm,mesin vektor pendukung
+2648,naivebayes,Naive Bayes
+2649,randomforest,hutan acak
+2650,decisiontree,pohon keputusan
+2651,logisticregression,regresi logistik
+2652,knn,tetangga terdekat
+2653,lightgbm,LightGBM
+2654,xgboost,XGBoost
+2655,catboost,CatBoost
+2656,cnn,jaringan saraf konvolusional
+2657,rnn,jaringan saraf berulang
+2658,lstm,memori jangka pendek panjang
+2659,bilstm,LSTM dua arah
+2660,gru,unit berulang berpagar
+2661,transformer,transformer
+2662,attention,perhatian
+2663,selfattention,perhatian mandiri
+2664,multimodal,multimodal
+2665,zeroshot,tanpa pelatihan khusus
+2666,fewshot,sedikit contoh
+2667,promptengineering,rekayasa prompt
+2668,hallucination,halusinasi model
+2669,benchmarking,pembandingan
+2670,leaderboard,papan peringkat
+2671,opensourceai,kecerdasan buatan sumber terbuka
+2672,closedsource,sumber tertutup
+2673,huggingface,Hugging Face
+2674,pytorch,PyTorch
+2675,tensorflow,TensorFlow
+2676,keras,Keras
+2677,scikitlearn,Scikit-learn
+2678,pandas,Pandas
+2679,numpy,NumPy
+2680,matplotlib,Matplotlib
+2681,seaborn,Seaborn
+2682,jupyter,Jupyter
+2683,notebook,buku catatan
+2684,kernel,kernel
+2685,runtime,waktu jalan
+2686,gpu,unit pemrosesan grafis
+2687,cpu,unit pemrosesan pusat
+2688,tpu,unit pemrosesan tensor
+2689,ram,memori akses acak
+2690,ssd,solid state drive
+2691,hdd,hard disk drive
+2692,bandwidth,lebar pita
+2693,latency,latensi
+2694,throughput,laju aliran
+2695,uptime,waktu aktif
+2696,downtime,waktu tidak aktif
+2697,ping,ping
+2698,packetloss,kehilangan paket
+2699,firewall,tembok api
+2700,vpn,jaringan privat virtual
+2701,proxy,proksi
+2702,dns,sistem nama domain
+2703,domain,domain
+2704,hosting,hosting
+2705,sharedhosting,hosting bersama
+2706,vps,server privat virtual
+2707,dedicatedserver,server khusus
+2708,cloudhosting,hosting awan
+2709,cpanel,cPanel
+2710,wordpress,WordPress
+2711,woocommerce,WooCommerce
+2712,shopify,Shopify
+2713,cms,sistem manajemen konten
+2714,plugin,pengaya
+2715,theme,tema
+2716,template,templat
+2717,landingpagebuilder,pembuat halaman tujuan
+2718,elementor,Elementor
+2719,webdesign,desain web
+2720,ux,pengalaman pengguna
+2721,ui,antarmuka pengguna
+2722,uidesign,desain antarmuka pengguna
+2723,uxresearch,riset pengalaman pengguna
+2724,wireframe,kerangka desain
+2725,mockup,tiruan desain
+2726,prototype,purwarupa
+2727,figma,Figma
+2728,adobexd,Adobe XD
+2729,sketchapp,Sketch
+2730,userjourney,perjalanan pengguna
+2731,accessibility,aksesibilitas
+2732,responsivedesign,desain responsif
+2733,darkmode,mode gelap
+2734,lightmode,mode terang
+2735,fullscreen,layar penuh
+2736,popup,jendela munculan
+2737,modal,kotak dialog
+2738,sidebar,bilah samping
+2739,navbar,bilah navigasi
+2740,breadcrumb,jejak navigasi
+2741,footer,bagian bawah halaman
+2742,header,bagian atas halaman
+2743,heroimage,gambar utama
+2744,carousel,tayangan bergilir
+2745,slider,penggeser
+2746,accordion,panel lipat
+2747,tooltip,petunjuk singkat
+2748,microinteraction,interaksi kecil
+2749,gamification,gamifikasi
+2750,leaderboards,papan peringkat
+2751,achievementbadge,lencana pencapaian
+2752,rewardpoint,poin penghargaan
+2753,loyaltyprogram,program loyalitas
+2754,membership,keanggotaan
+2755,premiumuser,pengguna premium
+2756,freeuser,pengguna gratis
+2757,subscription,langganan
+2758,subscribe,berlangganan
+2759,unsubscribe,berhenti berlangganan
+2760,trial,masa percobaan
+2761,freetrial,uji coba gratis
+2762,upgradeplan,tingkatkan paket
+2763,downgradeplan,turunkan paket
+2764,paywall,batas berbayar
+2765,checkoutpage,halaman pembayaran
+2766,paymentgateway,gerbang pembayaran
+2767,midtrans,Midtrans
+2768,xendit,Xendit
+2769,stripe,Stripe
+2770,paypal,PayPal
+2771,applepay,Apple Pay
+2772,googlepay,Google Pay
+2773,virtualaccount,rekening virtual
+2774,banktransfer,transfer bank
+2775,autodebet,debit otomatis
+2776,invoice,faktur
+2777,receipt,tanda terima
+2778,billing,penagihan
+2779,tax,pajak
+2780,ppn,pajak pertambahan nilai
+2781,pph,pajak penghasilan
+2782,npwp,nomor pokok wajib pajak
+2783,audit,audit
+2784,auditing,pengauditan
+2785,compliance,kepatuhan
+2786,legal,hukum
+2787,legalitas,keabsahan hukum
+2788,perizinan,izin usaha
+2789,oss,sistem perizinan berusaha
+2790,nib,nomor induk berusaha
+2791,hakcipta,hak cipta
+2792,paten,paten
+2793,merekdagang,merek dagang
+2794,copyright,hak cipta
+2795,trademark,merek dagang
+2796,privacypolicy,kebijakan privasi
+2797,termsofservice,syarat layanan
+2798,cookiepolicy,kebijakan kuki
+2799,disclaimer,penyangkalan
+2800,faq,pertanyaan yang sering diajukan
+2801,qna,tanya jawab
+2802,ama,tanya jawab terbuka
+2803,askmeanything,tanya saya apa saja
+2804,polling,jajak pendapat
+2805,survey,survei
+2806,feedback,umpan balik
+2807,testimonial,testimoni
+2808,reviewer,pengulas
+2809,ratingbintang,penilaian bintang
+2810,starseller,penjual unggulan
+2811,toprated,peringkat teratas
+2812,verified,terverifikasi
+2813,verifiedaccount,akun terverifikasi
+2814,bluecheck,tanda centang biru
+2815,centangbiru,verifikasi akun
+2816,officialaccount,akun resmi
+2817,fanaccount,akun penggemar
+2818,stanaccount,akun penggemar
+2819,personalaccount,akun pribadi
+2820,businessaccount,akun bisnis
+2821,privateaccount,akun privat
+2822,publicaccount,akun publik
+2823,closefriends,teman dekat
+2824,cf,teman dekat
+2825,mutualan,saling mengikuti
+2826,mutual,saling mengikuti
+2827,mutualku,orang yang saling mengikuti
+2828,followersnaik,pengikut bertambah
+2829,followersdrop,pengikut berkurang
+2830,shadowban,pembatasan jangkauan
+2831,algoritma,algoritme
+2832,algoritmanya,algoritme
+2833,discoverability,kemudahan ditemukan
+2834,viralmarketing,pemasaran viral
+2835,wordofmouth,promosi dari mulut ke mulut
+2836,communitybuilding,pembangunan komunitas
+2837,communitymanager,pengelola komunitas
+2838,moderatorchat,moderator percakapan
+2839,livemoderator,moderator siaran langsung
+2840,hostlive,pembawa acara siaran langsung
+2841,giftlive,hadiah siaran langsung
+2842,saweria,Saweria
+2843,trakteer,Trakteer
+2844,sociabuzz,Sociabuzz
+2845,tipcreator,memberi tip kepada kreator
+2846,donasi,sumbangan
+2847,crowdfunding,pendanaan bersama
+2848,kitabisa,Kitabisa
+2849,fundraising,penggalangan dana
+2850,charity,amal
+2851,charityevent,acara amal
+2852,volunteer,relawan
+2853,volunteering,kerelawanan
+2854,socialimpact,dampak sosial
+2855,nonprofit,nirlaba
+2856,yayasan,organisasi nirlaba
+2857,communityservice,pengabdian masyarakat
+2858,pengmas,pengabdian masyarakat
+2859,csr,tanggung jawab sosial perusahaan
+2860,sdgs,tujuan pembangunan berkelanjutan
+2861,sustainability,keberlanjutan
+2862,greenenergy,energi hijau
+2863,ecofriendly,ramah lingkungan
+2864,zerowaste,tanpa limbah
+2865,recycle,daur ulang
+2866,upcycle,guna ulang
+2867,climatechange,perubahan iklim
+2868,globalwarming,pemanasan global
+2869,carbonfootprint,jejak karbon
+2870,earthhour,jam bumi
+2871,saveearth,selamatkan bumi
+2872,savetheplanet,selamatkan planet
+2873,go green,hidup ramah lingkungan
+2874,greenliving,gaya hidup hijau
+2875,plantbased,berbasis tumbuhan
+2876,vegan,vegan
+2877,vegetarian,vegetarian
+2878,organicfood,makanan organik
+2879,farmtotable,dari kebun ke meja
+2880,sustainablefashion,mode berkelanjutan
+2881,ecotourism,wisata ramah lingkungan
+2882,travelsustainable,perjalanan berkelanjutan
+2883,cleanenergy,energi bersih
+2884,solarpanel,panel surya
+2885,electricvehicle,kendaraan listrik
+2886,ev,kendaraan listrik
+2887,chargingstation,stasiun pengisian daya
+2888,smartcity,kota pintar
+2889,digitaltransformation,transformasi digital
+2890,industry40,industri 4.0
+2891,society50,masyarakat 5.0
+2892,futureofwork,masa depan pekerjaan
+2893,futuretech,teknologi masa depan
+2894,innovation,inovasi
+2895,innovator,inovator
+2896,innovative,inovatif
+2897,creativity,kreativitas
+2898,creativeeconomy,ekonomi kreatif
+2899,creativepreneur,wirausaha kreatif
+2900,contenteconomy,ekonomi konten
+2901,creatorfund,dana kreator
+2902,monetisasi,monetisasi
+2903,monetize,menghasilkan pendapatan
+2904,adsense,AdSense
+2905,youtubepartner,mitra YouTube
+2906,tiktokcreator,kreator TikTok
+2907,instagramcreator,kreator Instagram
+2908,streamlabs,Streamlabs
+2909,obs,Open Broadcaster Software
+2910,livestreaming,siaran langsung
+2911,multistream,siaran ke banyak platform
+2912,podcaster,pembuat siniar
+2913,newsletter,buletin
+2914,emailmarketing,pemasaran surel
+2915,mailinglist,daftar surel
+2916,automation,otomatisasi
+2917,workflowautomation,otomatisasi alur kerja
+2918,zapier,Zapier
+2919,makecom,Make
+2920,n8n,n8n
+2921,chatgpt,ChatGPT
+2922,gemini,Gemini
+2923,claude,Claude
+2924,copilot,Copilot
+2925,perplexity,Perplexity
+2926,midjourney,Midjourney
+2927,stablediffusion,Stable Diffusion
+2928,sora,Sora
+2929,imagegeneration,pembuatan gambar
+2930,texttospeech,teks ke suara
+2931,speechtotext,suara ke teks
+2932,voiceclone,kloning suara
+2933,deepfake,pemalsuan digital
+2934,cybersecurity,keamanan siber
+2935,phishing,penipuan daring
+2936,malware,perangkat lunak berbahaya
+2937,ransomware,perangkat lunak penyandera
+2938,spyware,perangkat lunak mata-mata
+2939,passwordmanager,pengelola kata sandi
+2940,twofactorauthentication,autentikasi dua faktor
+2941,2fa,autentikasi dua faktor
+2942,otpcode,kode sekali pakai
+2943,databreach,kebocoran data
+2944,cyberattack,serangan siber
+2945,ethicalhacking,peretasan etis
+2946,bugbounty,program pencarian celah
+2947,pentesting,uji penetrasi
+2948,digitalfootprint,jejak digital
+2949,onlineprivacy,privasi daring
+2950,internetsecurity,keamanan internet
+2951,safebrowsing,penjelajahan aman
+2952,factcheck,pemeriksaan fakta
+2953,misinformation,misinformasi
+2954,disinformation,disinformasi
+2955,clickfarm,peternakan klik
+2956,botaccount,akun bot
+2957,sockpuppet,akun samaran
+2958,echochamber,ruang gema
+2959,filterbubble,gelembung filter
+2960,digitaldetox,detoks digital
+2961,screen time,waktu layar
+2962,screentime,waktu layar
+2963,doomposting,unggahan bernada pesimis
+2964,shitposting,unggahan asal-asalan
+2965,meme,meme
+2966,memes,meme
+2967,reactionmeme,meme reaksi
+2968,dankmeme,meme absurd
+2969,template meme,templat meme
+2970,insidejoke,candaan internal
+2971,runningjoke,candaan berulang
+2972,copypasta,teks yang sering disalin
+2973,copas,salin-tempel
+2974,copasin,menyalin
+2975,threadviral,utas viral
+2976,quoteoftheday,kutipan hari ini
+2977,motivationquote,kutipan motivasi
+2978,dailyreminder,pengingat harian
+2979,selfreminder,pengingat untuk diri sendiri
+2980,remindertoday,pengingat hari ini
+2981,mondaymotivation,motivasi hari Senin
+2982,fridayblessing,berkah hari Jumat
+2983,weekendmood,suasana akhir pekan
+2984,sundayvibes,suasana hari Minggu
+2985,latepost,unggahan terlambat
+2986,reuploadlagi,unggah ulang
+2987,archivepost,arsip unggahan
+2988,pinnedpost,unggahan yang disematkan
+2989,highlightstory,sorotan cerita
+2990,digitallegacy,warisan digital
+2991,internetculture,budaya internet
+2992,onlinecommunity,komunitas daring
+2993,globalcitizen,warga dunia
+2994,borderless,tanpa batas
+2995,connectedworld,dunia yang terhubung
+2996,futureisnow,masa depan adalah sekarang
+2997,nextgeneration,generasi berikutnya
+2998,beyondlimits,melampaui batas
+2999,keepinnovating,terus berinovasi
+3000,thejourneycontinues,perjalanan terus berlanjut
+3001,makasii,terima kasih
+3002,makasihh,terima kasih
+3003,makasiih,terima kasih
+3004,makasiii,terima kasih
+3005,makacii,terima kasih
+3006,mksih,terima kasih
+3007,mksii,terima kasih
+3008,mksihh,terima kasih
+3009,mkshh,terima kasih
+3010,mkasih,terima kasih
+3011,trims,terima kasih
+3012,trimakasih,terima kasih
+3013,terimakasii,terima kasih
+3014,terimakasi,terima kasih
+3015,terimakasihh,terima kasih
+3016,trmksh,terima kasih
+3017,thnks,terima kasih
+3018,thankss,terima kasih
+3019,thankss,terima kasih
+3020,thankyouu,terima kasih
+3021,gakk,tidak
+3022,gakkk,tidak
+3023,gakkkk,tidak
+3024,gax,tidak
+3025,gx,tidak
+3026,gkz,tidak
+3027,gakh,tidak
+3028,gaaa,tidak
+3029,nggakk,tidak
+3030,enggakk,tidak
+3031,s4y4,saya
+3032,s@y@,saya
+3033,54y4,saya
+3034,say4,saya
+3035,s4yaa,saya
+3036,4ku,aku
+3037,akuu,aku
+3038,4q,aku
+3039,aqqu,aku
+3040,akuhh,aku
+3041,k4mu,kamu
+3042,kamuu,kamu
+3043,kamoh,kamu
+3044,qmuu,kamu
+3045,qmuu,kamu
+3046,kmuu,kamu
+3047,kamyu,kamu
+3048,kamoe,kamu
+3049,loeh,kamu
+3050,luuu,kamu
+3051,bangeeet,banget
+3052,bangettt,banget
+3053,bangetz,banget
+3054,bangetss,banget
+3055,bangettuh,banget
+3056,bngt,banget
+3057,bngtt,banget
+3058,bnget,banget
+3059,banged,banget
+3060,bangetttt,banget
+3061,mantaaap,mantap
+3062,mantappp,mantap
+3063,mantapppp,mantap
+3064,mantulll,mantap
+3065,mantulz,mantap
+3066,mantaapp,mantap
+3067,mntp,mantap
+3068,mntap,mantap
+3069,m4nt4p,mantap
+3070,mantabbss,mantap
+3071,kereeennn,keren
+3072,kerennn,keren
+3073,krn,keren
+3074,kereeen,keren
+3075,k3r3n,keren
+3076,kereenz,keren
+3077,kerenabis,keren
+3078,kerennpol,keren
+3079,kereeeen,keren
+3080,kereeens,keren
+3081,lucuuu,lucu
+3082,luccu,lucu
+3083,lucuuuuu,lucu
+3084,luccuuu,lucu
+3085,lucuakut,lucu
+3086,gemess,gemas
+3087,gemessh,gemas
+3088,gemesin,gemas
+3089,gemay,gemas
+3090,gemayy,gemas
+3091,sediih,sedih
+3092,sediiihh,sedih
+3093,sedihhh,sedih
+3094,sedii,sedih
+3095,s3d1h,sedih
+3096,sedhy,sedih
+3097,sadness,sedih
+3098,sadboiii,sedih
+3099,sadgurl,sedih
+3100,sadlife,sedih
+3101,capek,capai
+3102,capekk,capai
+3103,capekkk,capai
+3104,capeeek,capai
+3105,capcy,capai
+3106,cpk,capai
+3107,cpkbanget,sangat capai
+3108,capepol,sangat capai
+3109,capedeh,capai
+3110,capekbro,capai
+3111,politikus,politikus
+3112,cebong,pendukung politik tertentu
+3113,kampret,pendukung politik tertentu
+3114,kadrun,istilah politik
+3115,buzzer,pendengung politik
+3116,buzzerrp,pendengung berbayar
+3117,oposisi,oposisi
+3118,koalisi,koalisi
+3119,capres,calon presiden
+3120,cawapres,calon wakil presiden
+3121,pilpres,pemilihan presiden
+3122,pilkada,pemilihan kepala daerah
+3123,pemilu,pemilihan umum
+3124,nyoblos,memberikan suara
+3125,golput,tidak menggunakan hak pilih
+3126,quickcount,hitung cepat
+3127,realcount,hitung nyata
+3128,exitpoll,jajak pendapat keluar
+3129,debatcapres,debat calon presiden
+3130,politikidentitas,politik identitas
+3131,maba2026,mahasiswa baru
+3132,anaksemesterakhir,mahasiswa semester akhir
+3133,semestertua,mahasiswa senior
+3134,angkatan24,mahasiswa angkatan 2024
+3135,angkatan25,mahasiswa angkatan 2025
+3136,angkatan26,mahasiswa angkatan 2026
+3137,anakhimpunan,anggota himpunan
+3138,bem,badan eksekutif mahasiswa
+3139,dpm,dewan perwakilan mahasiswa
+3140,ormawa,organisasi mahasiswa
+3141,kpmm,kelompok mahasiswa
+3142,ukm,unit kegiatan mahasiswa
+3143,kkn,kuliah kerja nyata
+3144,pkl,praktik kerja lapangan
+3145,ta,tugas akhir
+3146,sempro,seminar proposal
+3147,semhas,seminar hasil
+3148,kompre,ujian komprehensif
+3149,yudisium,yudisium
+3150,wisudawan,peserta wisuda
+3151,goalll,gol
+3152,gollll,gol
+3153,hattrick,tiga gol
+3154,assist,umpan gol
+3155,clean sheet,tanpa kebobolan
+3156,ucl,Liga Champions
+3157,epl,Liga Inggris
+3158,laliga,Liga Spanyol
+3159,seriea,Liga Italia
+3160,bundesliga,Liga Jerman
+3161,liga1,Liga 1 Indonesia
+3162,timnas,tim nasional
+3163,timnasday,hari pertandingan tim nasional
+3164,garuda,tim nasional Indonesia
+3165,garudamendunia,tim nasional Indonesia
+3166,coach,pelatih
+3167,manofthematch,pemain terbaik
+3168,motm,pemain terbaik
+3169,transferwindow,bursa transfer
+3170,derby,pertandingan rival
+3171,btc,Bitcoin
+3172,eth,Ethereum
+3173,sol,Solana
+3174,xrp,XRP
+3175,doge,Dogecoin
+3176,memecoin,koin meme
+3177,shitcoin,koin spekulatif
+3178,moon,kenaikan harga besar
+3179,tothemoon,naik sangat tinggi
+3180,rekt,mengalami kerugian besar
+3181,bagholder,pemegang aset rugi
+3182,paperhand,mudah menjual aset
+3183,diamondhand,tetap memegang aset
+3184,whale,pemilik aset besar
+3185,airdrop,pembagian aset gratis
+3186,staking,penguncian aset
+3187,yieldfarming,pertanian imbal hasil
+3188,dex,bursa terdesentralisasi
+3189,cex,bursa terpusat
+3190,bullrun,masa kenaikan pasar
+3191,bearmarket,masa penurunan pasar
+3192,altseason,musim kenaikan altcoin
+3193,koreksipasar,penurunan pasar
+3194,fud,ketakutan dan keraguan
+3195,fomo,takut ketinggalan
+3196,ngakakkk,tertawa
+3197,wkwkwkwk,tertawa
+3198,awokwokwok,tertawa
+3199,hahahahaa,tertawa
+3200,xixixixi,tertawa
+3201,m4k451h,terima kasih
+3202,m4k4s1h,terima kasih
+3203,m4k4s!h,terima kasih
+3204,m4k4s!hh,terima kasih
+3205,m4k4s1hh,terima kasih
+3206,m4k4cih,terima kasih
+3207,m4k4c!h,terima kasih
+3208,makas1h,terima kasih
+3209,mak451h,terima kasih
+3210,m4k4sihhh,terima kasih
+3211,t3r1m4k451h,terima kasih
+3212,t3r!m4k451h,terima kasih
+3213,t3r1m4k4s1h,terima kasih
+3214,t3rim4k4sih,terima kasih
+3215,t3r1m4k4s1hh,terima kasih
+3216,tr1m4k451h,terima kasih
+3217,trmksh,terima kasih
+3218,trmkshh,terima kasih
+3219,trm4k451h,terima kasih
+3220,t3ngkyuuu,terima kasih
+3221,g4k,tidak
+3222,g4kk,tidak
+3223,g4kkk,tidak
+3224,g4x,tidak
+3225,g4kh,tidak
+3226,g@k,tidak
+3227,g@kk,tidak
+3228,g4aaa,tidak
+3229,g4a,tidak
+3230,g4aakk,tidak
+3231,3ngg4k,tidak
+3232,3ngg4kk,tidak
+3233,3ngg4,tidak
+3234,3ngg4h,tidak
+3235,ngg4k,tidak
+3236,ngg4kk,tidak
+3237,ngg4aaa,tidak
+3238,n9gak,tidak
+3239,g4z,tidak
+3240,g4dz,tidak
+3241,54y4,saya
+3242,54y44,saya
+3243,s4y444,saya
+3244,5aya,saya
+3245,s4yaa,saya
+3246,5@y4,saya
+3247,$aya,saya
+3248,5ay4,saya
+3249,s4yy4,saya
+3250,s4yy44,saya
+3251,4kuhh,aku
+3252,4kuu,aku
+3253,4qu,aku
+3254,4qyu,aku
+3255,aqyu,aku
+3256,aquh,aku
+3257,4kkoe,aku
+3258,akoe,aku
+3259,4kue,aku
+3260,akuuu,aku
+3261,k4muh,kamu
+3262,k4muu,kamu
+3263,k4muuu,kamu
+3264,k4moe,kamu
+3265,kamuwh,kamu
+3266,k4myu,kamu
+3267,kamyuu,kamu
+3268,qmuu,kamu
+3269,qmuh,kamu
+3270,qmuuu,kamu
+3271,b4ng3t,banget
+3272,b4ng3tt,banget
+3273,b4n93t,banget
+3274,bang3t,banget
+3275,bangeeettt,banget
+3276,bangeeeeeet,banget
+3277,bng3t,banget
+3278,bngttt,banget
+3279,bangezt,banget
+3280,b4ngetzz,banget
+3281,m4nt4p,mantap
+3282,m4nt4pp,mantap
+3283,m4nt4ppp,mantap
+3284,m4ntaapp,mantap
+3285,m4ntul,mantap
+3286,m4ntulll,mantap
+3287,m4nt4bz,mantap
+3288,m4nt4bs,mantap
+3289,m4nt4ppz,mantap
+3290,m4n74p,mantap
+3291,k3r3n,keren
+3292,k3r3nn,keren
+3293,k3r3nnn,keren
+3294,k3reeen,keren
+3295,k3r3nz,keren
+3296,kr3n,keren
+3297,kr3nn,keren
+3298,kereeenzz,keren
+3299,k3r3nabis,keren
+3300,k3r3npol,keren
+3301,lucuuuuu,lucu
+3302,lucuuuuuu,lucu
+3303,lucukkk,lucu
+3304,lucuuzz,lucu
+3305,lucuyyy,lucu
+3306,luccuuuu,lucu
+3307,luccuy,lucu
+3308,lucu pol,lucu
+3309,lucu bgt,lucu
+3310,lucu parah,lucu
+3311,g3m35,gemas
+3312,g3m355,gemas
+3313,g3m3s,gemas
+3314,g3m4s,gemas
+3315,g3m4yy,gemas
+3316,g3moy,gemas
+3317,g3moyyy,gemas
+3318,g3m35h,gemas
+3319,g3m355h,gemas
+3320,g3m355hh,gemas
+3321,53d1h,sedih
+3322,53d1hh,sedih
+3323,53d1hhh,sedih
+3324,53diiih,sedih
+3325,53dboi,sedih
+3326,53dgurl,sedih
+3327,53dlife,sedih
+3328,sedihhhhhh,sedih
+3329,sediiiihhh,sedih
+3330,sediihhhh,sedih
+3331,c4p3k,capai
+3332,c4p3kk,capai
+3333,c4p3kkk,capai
+3334,capeeekkk,capai
+3335,capekkkk,capai
+3336,c4p3z,capai
+3337,cp3k,capai
+3338,cp3kk,capai
+3339,capekpol,capai
+3340,capekbangett,sangat capai
+3341,ng4k4k,tertawa
+3342,ng4k4kk,tertawa
+3343,ng4k4kkk,tertawa
+3344,ngakakkkk,tertawa
+3345,ngakakpol,tertawa
+3346,ngakakabis,tertawa
+3347,ng4k4kz,tertawa
+3348,ng4k4ks,tertawa
+3349,ngakakparah,tertawa
+3350,ngakakterus,tertawa
+3351,wkwkwkwkwk,tertawa
+3352,wkakakaka,tertawa
+3353,wkwwkwkw,tertawa
+3354,wkwk land,tertawa
+3355,wkwkwkz,tertawa
+3356,awokwokwokwok,tertawa
+3357,awokawok,tertawa
+3358,huehuehue,tertawa
+3359,hehehehe,tertawa
+3360,xixixixix,tertawa
+3361,anjjj,anjing
+3362,anjjjj,anjing
+3363,anjriit,anjing
+3364,anjrott,anjing
+3365,anjayy,anjing
+3366,anjayyy,anjing
+3367,anjas,anjing
+3368,anjasss,anjing
+3369,anjirrr,anjing
+3370,anjimmm,anjing
+3371,bjirr,terkejut
+3372,bjirrr,terkejut
+3373,bejirrr,terkejut
+3374,busettt,terkejut
+3375,busetdah,terkejut
+3376,astagaaa,terkejut
+3377,astagfirli,astagfirullah
+3378,yaampunnn,terkejut
+3379,wehhh,wah
+3380,wihhh,wah
+3381,timnasgaruda,tim nasional Indonesia
+3382,garudaasia,tim nasional Indonesia
+3383,garudaemas,tim nasional Indonesia
+3384,indopride,kebanggaan Indonesia
+3385,merahputih,Indonesia
+3386,anaksenayan,politikus
+3387,wakilrakyat,anggota legislatif
+3388,kursisenayan,jabatan legislatif
+3389,kampusmerdekaaa,program Kampus Merdeka
+3390,anakbem,anggota BEM
+3391,anakukm,anggota UKM
+3392,anakorganisasi,anggota organisasi
+3393,skripsiku,skripsi
+3394,pejuangta,pejuang tugas akhir
+3395,pejuangsempro,peserta seminar proposal
+3396,pejuangwisuda,peserta wisuda
+3397,anakkripto,investor kripto
+3398,holderbtc,pemegang Bitcoin
+3399,holdereth,pemegang Ethereum
+3400,cryptobro,penggemar kripto
+3401,1nst4gr4m,Instagram
+3402,1g,Instagram
+3403,igstory,cerita Instagram
+3404,iglive,siaran langsung Instagram
+3405,inst4,Instagram
+3406,inst4gramm,Instagram
+3407,insto,Instagram
+3408,inst4story,cerita Instagram
+3409,instareels,video pendek Instagram
+3410,reelss,video pendek
+3411,yt,YouTube
+3412,yutub,YouTube
+3413,yuutub,YouTube
+3414,utub,YouTube
+3415,youtubee,YouTube
+3416,ytshorts,video pendek YouTube
+3417,shortss,video pendek
+3418,subrek,berlangganan
+3419,subrekguys,berlangganan
+3420,subcribe,berlangganan
+3421,tiktokk,TikTok
+3422,tt,TikTok
+3423,ttshop,TikTok Shop
+3424,fypbanget,masuk halaman rekomendasi
+3425,fypppp,halaman rekomendasi
+3426,fyppppp,halaman rekomendasi
+3427,fypterus,halaman rekomendasi
+3428,fypdongg,halaman rekomendasi
+3429,masukfyp,masuk halaman rekomendasi
+3430,viralditiktok,viral di TikTok
+3431,tele,Telegram
+3432,telegrup,grup Telegram
+3433,telechannel,saluran Telegram
+3434,wa,WhatsApp
+3435,waa,WhatsApp
+3436,wapriv,pesan pribadi WhatsApp
+3437,wagroup,grup WhatsApp
+3438,wagc,grup WhatsApp
+3439,joinwagc,bergabung grup WhatsApp
+3440,wablast,pesan massal WhatsApp
+3441,dcserver,server Discord
+3442,dc,Discord
+3443,discordd,Discord
+3444,joinvc,bergabung panggilan suara
+3445,vcdiscord,panggilan suara Discord
+3446,teleponan,bertelepon
+3447,mabarrr,main bersama
+3448,mabar kuy,main bersama
+3449,gasmabar,ayo main bersama
+3450,mabarml,main Mobile Legends
+3451,mabarff,main Free Fire
+3452,mabarpubg,main PUBG
+3453,mabarvalo,main Valorant
+3454,mabarlol,main League of Legends
+3455,mlbb,Mobile Legends
+3456,mobilelegends,Mobile Legends
+3457,mobel lejen,Mobile Legends
+3458,mole,Mobile Legends
+3459,emel,Mobile Legends
+3460,ml,Mobile Legends
+3461,ff,Free Fire
+3462,freefiree,Free Fire
+3463,ep ep,Free Fire
+3464,pubgm,PUBG Mobile
+3465,pubgg,PUBG
+3466,valorantt,Valorant
+3467,valo,Valorant
+3468,vct,Valorant Champions Tour
+3469,genshin,Genshin Impact
+3470,genshinimpact,Genshin Impact
+3471,hok,Honor of Kings
+3472,hokk,Honor of Kings
+3473,roblox,Roblox
+3474,minekraft,Minecraft
+3475,minecraftt,Minecraft
+3476,stumble,Stumble Guys
+3477,stumbleguys,Stumble Guys
+3478,steam,Steam
+3479,epicgames,Epic Games
+3480,riotgames,Riot Games
+3481,gacha,sistem undian
+3482,gachaaa,sistem undian
+3483,pull,melakukan undian
+3484,pullrate,tingkat keberhasilan undian
+3485,rateup,peningkatan peluang
+3486,pity,jaminan undian
+3487,softpity,jaminan awal
+3488,hardpity,jaminan penuh
+3489,reroll,mengulang akun
+3490,mainacc,akun utama
+3491,altacc,akun alternatif
+3492,smurf,akun tambahan
+3493,booster,peningkat peringkat
+3494,joki,pemain pengganti berbayar
+3495,jokirank,jasa peningkatan peringkat
+3496,pushrankk,menaikkan peringkat
+3497,pushmythic,menuju peringkat Mythic
+3498,mythicalglory,peringkat Mythical Glory
+3499,immortal,peringkat Immortal
+3500,radiant,peringkat Radiant
+3501,noobz,pemula
+3502,nubie,pemula
+3503,newbiee,pemula
+3504,proplayerz,pemain profesional
+3505,ggg,hebat
+3506,ggwpbro,permainan yang bagus
+3507,ezpz,mudah
+3508,ezzzz,mudah
+3509,carryabangku,membawa kemenangan
+3510,hardcarryyy,membawa kemenangan
+3511,feeder,sering kalah
+3512,feedd,sering kalah
+3513,feeding,sering kalah
+3514,afkk,tidak berada di depan perangkat
+3515,afk dulu,tidak berada di depan perangkat
+3516,dcgame,terputus dari permainan
+3517,lagbanget,keterlambatan tinggi
+3518,ngelag,mengalami keterlambatan
+3519,lagparah,keterlambatan tinggi
+3520,pingmerah,latensi tinggi
+3521,toxicplayer,pemain berperilaku buruk
+3522,toxicbang,berperilaku buruk
+3523,flamer,orang yang suka menghina
+3524,trashtalk,ucapan menghina
+3525,reportdia,laporkan dia
+3526,banaja,blokir saja
+3527,cheater,pemain curang
+3528,wallhack,kecurangan permainan
+3529,aimbot,alat bidik otomatis
+3530,hackmap,peta curang
+3531,scriptuser,pengguna skrip curang
+3532,ngecheat,berbuat curang
+3533,rankturun,turun peringkat
+3534,naikrank,naik peringkat
+3535,topglobal,peringkat dunia
+3536,topindo,peringkat Indonesia
+3537,sultanml,pemain kaya Mobile Legends
+3538,skinlegend,skin legenda
+3539,epicskin,skin epik
+3540,collectorskinn,skin kolektor
+3541,javv,bahasa Jawa
+3542,jowo,bahasa Jawa
+3543,wongjowo,orang Jawa
+3544,piye,bagaimana
+3545,piyekabare,bagaimana kabarnya
+3546,opo,apa
+3547,opoiki,apa ini
+3548,opojal,apa
+3549,ora,tidak
+3550,oraa,tidak
+3551,ra,tidak
+3552,rapopo,tidak apa-apa
+3553,gapopo,tidak apa-apa
+3554,ndak,tidak
+3555,ndakpopo,tidak apa-apa
+3556,nggeh,iya
+3557,nggih,iya
+3558,injih,iya
+3559,monggo,silakan
+3560,maturnuwun,terima kasih
+3561,punteneuy,permisi
+3562,puntennuhun,permisi
+3563,kumaha,bagaimana
+3564,kumahakabarna,bagaimana kabarnya
+3565,naha,mengapa
+3566,teuing,tidak tahu
+3567,abdi,saya
+3568,aing,saya
+3569,maneh,kamu
+3570,urang,saya
+3571,hatur nuhun,terima kasih
+3572,sampurasun,salam Sunda
+3573,rampes,baik
+3574,puntenkang,permisi
+3575,mangga,silakan
+3576,bah,sapaan
+3577,horas,salam Batak
+3578,mauliate,terima kasih
+3579,aha,apa
+3580,ito,sapaan teman
+3581,eda,jangan
+3582,bahenol,menarik
+3583,cakapbah,bagus
+3584,ndang,cepat
+3585,lekaslah,cepat
+3586,cepetanwoi,cepat
+3587,woii,hai
+3588,woyyy,hai
+3589,brodiee,saudara
+3590,brobro,saudara
+3591,sisbro,saudari
+3592,sobatgaming,teman bermain
+3593,sobatmabar,teman bermain
+3594,bestieml,sahabat Mobile Legends
+3595,anakwarnet,pengunjung warung internet
+3596,warnetan,bermain di warung internet
+3597,rentalps,tempat sewa PlayStation
+3598,psan,bermain PlayStation
+3599,ps5,PlayStation 5
+3600,xbox,Xbox
+3601,senenggg,senang
+3602,senengggg,senang
+3603,senengbgtt,sangat senang
+3604,senenk,senang
+3605,seneeeng,senang
+3606,senengpoll,sangat senang
+3607,happyyy,senang
+3608,hepiii,senang
+3609,happyyy,senang
+3610,h4ppy,senang
+3611,kesell,kesal
+3612,keselll,kesal
+3613,keselbgtt,sangat kesal
+3614,keseeell,kesal
+3615,keselpol,sangat kesal
+3616,kesalabis,sangat kesal
+3617,ngeselin,menjengkelkan
+3618,nyebelin,menjengkelkan
+3619,keselbangett,sangat kesal
+3620,keselparah,sangat kesal
+3621,marahhh,marah
+3622,marahhhh,marah
+3623,m4r4h,marah
+3624,m4r4hhh,marah
+3625,ngamukkk,mengamuk
+3626,ngambek,merajuk
+3627,ngambekkk,merajuk
+3628,badmoodd,suasana hati buruk
+3629,emosiii,emosi
+3630,emosian,mudah marah
+3631,capehati,lelah secara emosional
+3632,kecewaa,kecewa
+3633,kecewaaa,kecewa
+3634,kecewabgt,sangat kecewa
+3635,kecewaparah,sangat kecewa
+3636,disappointed,kecewa
+3637,kecewaberat,sangat kecewa
+3638,nyesekkk,sesak hati
+3639,nyeseeek,sesak hati
+3640,sakitati,sakit hati
+3641,bahagiaaa,bahagia
+3642,bahagiaaaa,bahagia
+3643,bahagiapol,sangat bahagia
+3644,happybanget,sangat bahagia
+3645,senangsekali,sangat bahagia
+3646,terharuuu,terharu
+3647,haruuu,terharu
+3648,mewekk,menangis
+3649,mewekkk,menangis
+3650,nangisdong,menangis
+3651,nangisbanget,sangat sedih
+3652,cryinggg,menangis
+3653,crybaby,mudah menangis
+3654,cryinginside,sedih
+3655,airmataku,air mata
+3656,terenyuh,terharu
+3657,terharubgt,sangat terharu
+3658,speechlesss,tidak dapat berkata-kata
+3659,speechlessbanget,sangat takjub
+3660,gabisa berkata,tidak dapat berkata-kata
+3661,astajim,astagfirullah
+3662,astagaaa,astagfirullah
+3663,astaghfirullah,astagfirullah
+3664,astagfirrullah,astagfirullah
+3665,masyaallahh,masyaallah
+3666,mashallah,masyaallah
+3667,subhanallahh,subhanallah
+3668,alhamdulilah,alhamdulillah
+3669,alhamdulillaah,alhamdulillah
+3670,insyaallah,insyaallah
+3671,amiin,amin
+3672,aamiin,amin
+3673,aamiinn,amin
+3674,aminnn,amin
+3675,yaallahhh,ya Allah
+3676,yaallahh,ya Allah
+3677,yaampunn,ya ampun
+3678,ampunbanggg,ampun
+3679,ampunsepuhhh,ampun
+3680,masuksurga,masuk surga
+3681,urangawak,orang Minang
+3682,awak,saya
+3683,ambo,saya
+3684,denai,saya
+3685,uda,kakak laki-laki
+3686,uni,kakak perempuan
+3687,indak,tidak
+3688,indakapoapo,tidak apa-apa
+3689,baa,bagaimana
+3690,apo,apa
+3691,apoiyo,apa iya
+3692,lahkama,ke mana
+3693,kamano,ke mana
+3694,janlupo,jangan lupa
+3695,makasiuda,terima kasih
+3696,tabik,salam
+3697,salamurangawak,salam Minang
+3698,dima,di mana
+3699,kaaiko,ke sini
+3700,urangminang,orang Minang
+3701,kiye,begini
+3702,ko,kamu
+3703,ta,kita
+3704,mace,ibu
+3705,pace,ayah
+3706,sa,saya
+3707,koorang,kalian
+3708,kitong,kita
+3709,dongorang,mereka
+3710,sudahkahko,apakah kamu sudah
+3711,papuahebat,Papua hebat
+3712,anaktimur,orang Indonesia bagian timur
+3713,timurkeras,orang timur yang tangguh
+3714,papualand,Papua
+3715,tanahpapua,Papua
+3716,bugispride,kebanggaan Bugis
+3717,makkunrai,perempuan
+3718,uroane,laki-laki
+3719,iyye,iya
+3720,tabe,permisi
+3721,ki,kamu
+3722,melo,datang
+3723,jokka,pergi
+3724,sipakatau,saling menghormati
+3725,sulselpride,kebanggaan Sulawesi Selatan
+3726,balipride,kebanggaan Bali
+3727,rahajeng,selamat
+3728,suksma,terima kasih
+3729,matursuksma,terima kasih
+3730,omswastiastu,salam pembuka
+3731,punapi,apa
+3732,tiang,saya
+3733,ragane,kamu
+3734,ngiring,ikut
+3735,sampuns,sudah
+3736,napi,apa
+3737,bli,kakak laki-laki
+3738,mbok,ibu
+3739,gede,besar
+3740,ajik,ayah
+3741,kpoper,penggemar K-Pop
+3742,kpopers,penggemar K-Pop
+3743,army,penggemar BTS
+3744,blink,penggemar Blackpink
+3745,once,penggemar TWICE
+3746,moa,penggemar TXT
+3747,carat,penggemar Seventeen
+3748,engene,penggemar ENHYPEN
+3749,stay,penggemar Stray Kids
+3750,nctzen,penggemar NCT
+3751,exo-l,penggemar EXO
+3752,shawol,penggemar SHINee
+3753,elf,penggemar Super Junior
+3754,fandomwar,perselisihan antar penggemar
+3755,fanwar,perselisihan penggemar
+3756,biaswrecked,idola yang menggeser favorit
+3757,biasline,daftar idola favorit
+3758,ultgroup,grup favorit utama
+3759,cb,comeback
+3760,streamingparty,acara menonton bersama
+3761,streammassal,menonton bersama
+3762,voteidol,memberi suara untuk idola
+3763,votingmassal,pemungutan suara bersama
+3764,lightstickku,tongkat lampu saya
+3765,photocard,kartu foto
+3766,poca,kartu foto
+3767,pob,bonus pra-pesan
+3768,albumsealed,album tersegel
+3769,albumunsealed,album terbuka
+3770,fansite,situs penggemar
+3771,cosplayerindo,pemeran karakter Indonesia
+3772,jejepangan,menyukai budaya Jepang
+3773,otwjejepangan,menuju acara Jepang
+3774,wibunolep,wibu yang tidak bersosialisasi
+3775,otakuindo,penggemar anime Indonesia
+3776,animelover,pecinta anime
+3777,mangalover,pecinta manga
+3778,animenight,malam menonton anime
+3779,animemarathon,menonton anime terus-menerus
+3780,coswalk,parade cosplay
+3781,eventjejepangan,acara budaya Jepang
+3782,comifuro,acara budaya populer
+3783,comiccon,konvensi komik
+3784,jejepangfest,festival Jepang
+3785,vtuber,penghibur virtual
+3786,oshiku,idola virtual favorit
+3787,hololive,Hololive
+3788,nijisanji,Nijisanji
+3789,clipper,pembuat potongan video
+3790,reactor,pembuat video reaksi
+3791,livereaction,reaksi langsung
+3792,streamer,penyiar langsung
+3793,streamsniper,pengganggu siaran langsung
+3794,donothingsilly,jangan lakukan hal bodoh
+3795,chatspam,spam percakapan
+3796,emotspam,spam emotikon
+3797,pogchamp,ekspresi antusias
+3798,pepega,istilah lucu internet
+3799,kekw,tertawa
+3800,monkas,ekspresi gugup
+3801,skibidi,istilah meme internet
+3802,skibiditoilet,meme internet
+3803,rizz,daya tarik
+3804,unspokenrizz,daya tarik alami
+3805,rizzler,orang yang memiliki daya tarik
+3806,negativeaura,kesan negatif
+3807,positiveauraa,kesan positif
+3808,aurafarming,membangun citra diri
+3809,aura+1000,sangat berwibawa
+3810,aura9999,sangat berwibawa
+3811,sigmaedit,video tokoh percaya diri
+3812,sigmaboy,laki-laki mandiri
+3813,sigmamale,laki-laki mandiri
+3814,alphamale,pemimpin laki-laki
+3815,betamale,laki-laki pengikut
+3816,gigachadd,orang yang sangat percaya diri
+3817,chad,orang yang percaya diri
+3818,based,berpendirian kuat
+3819,cringe,memalukan
+3820,cringeee,memalukan
+3821,delulu,berkhayal berlebihan
+3822,deluluisthesolulu,khayalan adalah solusi
+3823,copium,hiburan diri
+3824,hopium,harapan
+3825,brainrot,obsesi berlebihan
+3826,genzbrainrot,bahasa gaul Gen Z
+3827,ohio,meme internet
+3828,onlyinohio,hal aneh
+3829,sus,mencurigakan
+3830,sussybaka,orang mencurigakan
+3831,amongus,meme permainan
+3832,imposter,penyamar
+3833,impostor,penyamar
+3834,venting,mencurahkan perasaan
+3835,vent,mencurahkan isi hati
+3836,touchgrass,keluar dan bersosialisasi
+3837,gooutside,keluar rumah
+3838,chronicallyonline,terlalu sering daring
+3839,terminallyonline,terlalu lama berada di internet
+3840,npcenergy,seperti karakter non-pemain
+3841,maincharenergy,energi tokoh utama
+3842,maincharvibes,suasana tokoh utama
+3843,villainarc,fase menjadi antagonis
+3844,redemptionarc,fase perbaikan diri
+3845,characterdevelopment,perkembangan karakter
+3846,plotarmor,perlindungan tokoh utama
+3847,canon event,peristiwa penting
+3848,corecore,konten reflektif
+3849,corecoreedit,video reflektif
+3850,literallyme,sangat menggambarkan diri
+3851,slay,hebat
+3852,slayyy,hebat
+3853,slayed,berhasil tampil hebat
+3854,ate,sangat berhasil
+3855,ateandleftnocrumbs,sangat berhasil
+3856,queenbehavior,perilaku luar biasa
+3857,kingbehavior,perilaku luar biasa
+3858,mother,ikon perempuan
+3859,mothering,sangat mengesankan
+3860,iconicqueen,ikonik
+3861,yasqueen,hebat
+3862,periodt,titik
+3863,purrr,bagus
+3864,serve,menampilkan dengan baik
+3865,servinglooks,berpenampilan menarik
+3866,cunty,sangat modis
+3867,itsgiving,memberikan kesan
+3868,itsgivingrich,terlihat mewah
+3869,itsgivingmaincharacter,berkesan seperti tokoh utama
+3870,ateitup,melakukan dengan sangat baik
+3871,situationship,hubungan tanpa kepastian
+3872,talkingstage,masa pendekatan
+3873,softlaunchpacar,memperkenalkan pasangan secara halus
+3874,hardlaunchpacar,memperkenalkan pasangan secara terbuka
+3875,crushh,orang yang disukai
+3876,crushku,orang yang saya sukai
+3877,gebetann,orang yang didekati
+3878,gebetanbaru,orang yang sedang didekati
+3879,pdkt,pendekatan
+3880,pdktterus,terus melakukan pendekatan
+3881,friendzone,zona pertemanan
+3882,brozone,dianggap saudara
+3883,lovebombingg,memberi perhatian berlebihan
+3884,ghostingg,menghilang tanpa kabar
+3885,slowfade,mengurangi komunikasi secara perlahan
+3886,breadcrumbingg,memberi harapan sedikit demi sedikit
+3887,benching,menjadikan cadangan hubungan
+3888,orbiting,tetap mengamati mantan
+3889,stalking,mengawasi
+3890,nstalk,mengamati media sosial
+3891,mutualfeelings,perasaan yang sama
+3892,one sided love,cinta bertepuk sebelah tangan
+3893,onesided,sepihak
+3894,greenforest,pasangan yang baik
+3895,greenflagbanget,tanda sangat baik
+3896,redflagparah,tanda sangat buruk
+3897,beigeflagg,tanda netral
+3898,yellowflag,tanda peringatan
+3899,blackflag,tanda sangat buruk
+3900,toxicbangett,sangat buruk
+3901,bjirrr,ungkapan terkejut
+3902,bjirr,ungkapan terkejut
+3903,bjrit,ungkapan terkejut
+3904,jirrr,ungkapan terkejut
+3905,jirr,ungkapan terkejut
+3906,jir,ungkapan terkejut
+3907,anjirrrr,ungkapan terkejut
+3908,anjayyyy,ungkapan kagum
+3909,anjasss,ungkapan kagum
+3910,anjrottt,ungkapan terkejut
+3911,bejirrrr,ungkapan terkejut
+3912,beuhh,ungkapan kagum
+3913,behhh,ungkapan kagum
+3914,wehjj,ungkapan kaget
+3915,wadidaw,ungkapan kagum
+3916,waduhhh,ungkapan kaget
+3917,busetttt,ungkapan kaget
+3918,gileee,gila
+3919,gilakk,gila
+3920,gilsss,hebat
+3921,mager akut,sangat malas bergerak
+3922,rebahanterus,terus berbaring
+3923,gabutpol,sangat tidak ada kegiatan
+3924,gabuters,orang yang tidak ada kegiatan
+3925,gabutmax,sangat tidak ada kegiatan
+3926,healingdulu,beristirahat sejenak
+3927,healingtipis,berlibur singkat
+3928,healingtipistipis,berlibur singkat
+3929,healingbanget,sedang berlibur
+3930,healingmulu,terus berlibur
+3931,nongki,berkumpul
+3932,nongkuy,ayo berkumpul
+3933,nongkiskuy,ayo berkumpul
+3934,nongkrongtipis,berkumpul sebentar
+3935,nongkrongdulu,berkumpul dahulu
+3936,gaskeun,ayo lakukan
+3937,gaspolll,ayo lakukan
+3938,gasterus,terus lakukan
+3939,gasaja,langsung lakukan
+3940,gasbang,ayo
+3941,skuyy,ayo
+3942,skuyyyy,ayo
+3943,cusss,ayo pergi
+3944,cusskeun,ayo berangkat
+3945,otwbang,sedang dalam perjalanan
+3946,otwwww,sedang dalam perjalanan
+3947,otwnih,sedang dalam perjalanan
+3948,onmywayy,sedang menuju
+3949,meluncurr,sedang berangkat
+3950,merapattt,mendekat
+3951,mantappjiwa,sangat mantap
+3952,josgandos,sangat bagus
+3953,ciamik,bagus
+3954,ciamikkk,bagus
+3955,topcer,sangat bagus
+3956,topmarkotop,sangat bagus
+3957,josss,bagus
+3958,josssgandos,sangat bagus
+3959,maknyusss,sangat enak
+3960,mantuljiwa,sangat mantap
+3961,sepuhh,orang yang sangat berpengalaman
+3962,sepuhgaming,orang berpengalaman dalam gim
+3963,masterrr,ahli
+3964,mastah,ahli
+3965,mastahhh,ahli
+3966,suhuu,guru
+3967,suhuuh,guru
+3968,sultanbanget,sangat kaya
+3969,sultanabis,sangat kaya
+3970,crazyrich,sangat kaya
+3971,orangdalem,orang yang memiliki koneksi
+3972,ordal,orang dalam
+3973,ordall,orang dalam
+3974,jalurordal,jalur orang dalam
+3975,nepobaby,orang yang diuntungkan koneksi keluarga
+3976,anakemas,orang yang diistimewakan
+3977,goldenchild,anak yang diistimewakan
+3978,privilegecheck,pemeriksaan hak istimewa
+3979,selfmade,berhasil dengan usaha sendiri
+3980,fromzerotohero,berhasil dari nol
+3981,workhardplayhard,bekerja keras dan menikmati hidup
+3982,riseandgrind,bangun dan bekerja keras
+3983,keepgrinding,terus bekerja keras
+3984,letsgoo,ayo
+3985,letsgoooo,ayo
+3986,wegotthis,kita pasti bisa
+3987,lockedin,sangat fokus
+3988,dialedin,sangat fokus
+3989,staylockedin,tetap fokus
+3990,cook,melakukan dengan baik
+3991,letshimcook,biarkan dia melakukannya
+3992,cooked,gagal
+3993,imcooked,saya dalam masalah
+3994,wearecooked,kita dalam masalah
+3995,overcooked,berlebihan
+3996,cooking,sedang melakukan sesuatu dengan baik
+3997,nocap,jujur
+3998,frfr,benar-benar
+3999,ong,demi Tuhan
+4000,istg,saya bersumpah
+4001,imooo,menurut saya
+4002,imho,menurut saya dengan rendah hati
+4003,idk,saya tidak tahu
+4004,idkkkk,saya tidak tahu
+4005,idc,saya tidak peduli
+4006,idgaf,saya tidak peduli
+4007,tbh,sejujurnya
+4008,tbhfr,sejujurnya
+4009,btw,omong-omong
+4010,btww,omong-omong
+4011,asap,sesegera mungkin
+4012,fyi,sebagai informasi
+4013,afaik,sepanjang yang saya ketahui
+4014,irl,di kehidupan nyata
+4015,lmao,tertawa terbahak-bahak
+4016,lmfao,tertawa sangat keras
+4017,rofl,tertawa berguling-guling
+4018,omg,ya Tuhan
+4019,omggg,ya Tuhan
+4020,wtf,ungkapan keterkejutan
+4021,wtffff,ungkapan keterkejutan
+4022,brb,segera kembali
+4023,gtg,harus pergi
+4024,ttyl,bicara lagi nanti
+4025,ily,aku mencintaimu
+4026,ilysm,aku sangat mencintaimu
+4027,ilymore,aku lebih mencintaimu
+4028,xoxo,peluk dan cium
+4029,gm,selamat pagi
+4030,gn,selamat malam
+4031,gn8,selamat malam
+4032,hbd,selamat ulang tahun
+4033,hbdd,selamat ulang tahun
+4034,hbdyaa,selamat ulang tahun
+4035,hny,sayang
+4036,babe,sayang
+4037,babee,sayang
+4038,beb,sayang
+4039,bebeb,sayang
+4040,bebs,sayang
+4041,bebebku,sayangku
+4042,ayang,sayang
+4043,ayangg,sayang
+4044,ayank,sayang
+4045,sayank,sayang
+4046,sayanggku,sayangku
+4047,mylove,cintaku
+4048,myluv,cintaku
+4049,boo,sayang
+4050,cutiepie,orang yang menggemaskan
+4051,bestieee,sahabat
+4052,bestay,sahabat
+4053,bestayy,sahabat
+4054,bestfriendforever,sahabat selamanya
+4055,bff,sahabat selamanya
+4056,brooo,saudara
+4057,brotha,saudara
+4058,brotherr,saudara
+4059,sis,saudari
+4060,siss,saudari
+4061,sissta,saudari
+4062,bestbro,sahabat laki-laki
+4063,bestsis,sahabat perempuan
+4064,homie,teman dekat
+4065,homiess,teman dekat
+4066,fam,keluarga/teman dekat
+4067,fams,keluarga/teman dekat
+4068,squad,kelompok
+4069,squaddd,kelompok
+4070,gengs,kelompok
+4071,gengku,kelompok saya
+4072,circless,lingkaran pertemanan
+4073,innercircle,lingkaran dalam
+4074,mypeople,orang-orang saya
+4075,supportsystem,sistem pendukung
+4076,supportive,mendukung
+4077,supportbanget,sangat mendukung
+4078,wholesome,menyenangkan dan positif
+4079,wholesomee,menyenangkan dan positif
+4080,hearthwarming,menghangatkan hati
+4081,heartbroken,patah hati
+4082,heartbreak,patah hati
+4083,brokenhome,keluarga tidak utuh
+4084,brokenhearted,patah hati
+4085,moveon,melupakan masa lalu
+4086,moveonnn,melupakan masa lalu
+4087,gagalmoveon,belum bisa melupakan
+4088,balikan,kembali berpacaran
+4089,putuscinta,berpisah
+4090,putusss,berpisah
+4091,putusnyambung,hubungan tidak stabil
+4092,clbk,cinta lama bersemi kembali
+4093,mantanku,mantan saya
+4094,mantulover,mantan yang dicintai
+4095,exx,mantan
+4096,exboy,mantan pacar laki-laki
+4097,exgirl,mantan pacar perempuan
+4098,taken,sudah memiliki pasangan
+4099,singlee,lajang
+4100,jomblohappy,bahagia tanpa pasangan
+4101,jones,jomblo ngenes
+4102,jomblongenes,lajang yang sedih
+4103,singlefighter,lajang
+4104,singleblessedness,bahagia melajang
+4105,takendong,sudah punya pasangan
+4106,marryme,nikahi aku
+4107,nikahmuda,menikah muda
+4108,nikahyuk,ayo menikah
+4109,tunangan,bertunangan
+4110,lamaran,melamar
+4111,weddinggoals,pernikahan impian
+4112,prewed,foto pranikah
+4113,akad,akad nikah
+4114,resepsi,pesta pernikahan
+4115,halalrelationship,hubungan yang sesuai syariat
+4116,taaruf,perkenalan untuk menikah
+4117,taaruff,perkenalan untuk menikah
+4118,ikhwan,laki-laki muslim
+4119,akhwat,perempuan muslim
+4120,ukhti,saudari
+4121,akhi,saudara
+4122,ana,saya
+4123,antum,kamu
+4124,afwan,maaf
+4125,syukron,terima kasih
+4126,jazakallah,semoga Allah membalas kebaikan
+4127,jazakumullah,semoga Allah membalas kebaikan
+4128,barakallah,semoga Allah memberkahi
+4129,fiamanillah,dalam lindungan Allah
+4130,allahummaamiin,"ya Allah, kabulkanlah"
+4131,semogaberkah,semoga diberkahi
+4132,doakanaku,mohon doanya
+4133,mohondoa,memohon doa
+4134,titipdoa,meminta doa
+4135,masyallahtabarakallah,masyaallah tabarakallah
+4136,tabarakallah,semoga diberkahi
+4137,insyaallahy,insyaallah
+4138,insyaalloh,insyaallah
+4139,inshaallah,insyaallah
+4140,bismillahirohmanirohim,bismillahirrahmanirrahim
+4141,semangatterus,tetap semangat
+4142,tetapkuat,tetap kuat
+4143,janganmenyerah,pantang menyerah
+4144,staystrong,tetap kuat
+4145,staypositive,tetap positif
+4146,keepgoing,terus maju
+4147,nevergiveup,jangan menyerah
+4148,dontquit,jangan berhenti
+4149,youcandoit,kamu bisa
+4150,ibelieveinyou,aku percaya padamu
+4151,hwaiting,semangat
+4152,semangattt,semangat
+4153,semangad,semangat
+4154,cemungudh,semangat
+4155,cemungut,semangat
+4156,cemungutyah,semangat
+4157,semongko,semangat
+4158,semongkoo,semangat
+4159,semangatpol,sangat semangat
+4160,semangatpokkoknya,tetap semangat
+4161,ngopi dulu,minum kopi dahulu
+4162,ngopiii,minum kopi
+4163,kopken,kopi Kenangan
+4164,starbaks,Starbucks
+4165,janjiwajiwa,Janji Jiwa
+4166,kopisusu,kopi susu
+4167,kopihitam,kopi hitam
+4168,ngopibareng,minum kopi bersama
+4169,kopdar,kopi darat/pertemuan
+4170,kopdarrr,pertemuan
+4171,meetup,pertemuan
+4172,meetupbareng,bertemu bersama
+4173,hangout,berkumpul
+4174,hangoutt,berkumpul
+4175,staycation,berlibur di dekat rumah
+4176,staycationn,berlibur di dekat rumah
+4177,vacayy,berlibur
+4178,vacationmode,mode liburan
+4179,travelingg,berwisata
+4180,travelbuddy,teman perjalanan
+4181,jalanjalan,berwisata
+4182,jalanjalann,berwisata
+4183,trip,perjalanan
+4184,trippp,perjalanan
+4185,roadtrippp,perjalanan darat
+4186,sunsetlover,pecinta matahari terbenam
+4187,sunrisehunter,pemburu matahari terbit
+4188,goldenhour,waktu emas
+4189,viewbagus,pemandangan indah
+4190,viewnyacakep,pemandangan indah
+4191,cakeppp,cantik
+4192,cantikkk,cantik
+4193,gantenggg,tampan
+4194,gantengpoll,sangat tampan
+4195,uwuuu,ungkapan gemas
+4196,uwuwuwu,ungkapan gemas
+4197,awww,ungkapan gemas
+4198,awwsosweet,sangat manis
+4199,sosweettt,sangat manis
+4200,gemoyyy,gemas
+4201,smngt,semangat
+4202,smngtt,semangat
+4203,smgttt,semangat
+4204,smngat,semangat
+4205,smngad,semangat
+4206,smangat,semangat
+4207,smangattt,semangat
+4208,smgat,semangat
+4209,smgtpol,sangat semangat
+4210,smngtbro,semangat
+4211,trmkshhh,terima kasih
+4212,trimskasih,terima kasih
+4213,trimakaci,terima kasih
+4214,trimakasy,terima kasih
+4215,tengkyu,terima kasih
+4216,tenkyu,terima kasih
+4217,thankuuu,terima kasih
+4218,makacihh,terima kasih
+4219,mkcih,terima kasih
+4220,mkshbang,terima kasih
+4221,pls,tolong
+4222,plis,tolong
+4223,pliss,tolong
+4224,plisss,tolong
+4225,plisbang,tolong
+4226,plz,tolong
+4227,plzzz,tolong
+4228,pleaseee,tolong
+4229,tolongdong,tolong
+4230,helpme,tolong saya
+4231,sory,maaf
+4232,soryy,maaf
+4233,sowwy,maaf
+4234,maapp,maaf
+4235,maappp,maaf
+4236,maafin,memaafkan
+4237,maf,maaf
+4238,mff,maaf
+4239,mffy,maaf
+4240,soriyaa,maaf
+4241,:v,tertawa
+4242,:vv,tertawa
+4243,:vvv,tertawa
+4244,xd,tertawa
+4245,xD,tertawa
+4246,XD,tertawa
+4247,xdd,tertawa
+4248,T_T,sedih
+4249,TT,sedih
+4250,:'(,sedih
+4251,;-;,sedih
+4252,:'),terharu
+4253,uwu,ungkapan gemas
+4254,owo,ungkapan terkejut
+4255,owooo,ungkapan terkejut
+4256,>_<,malu
+4257,._.,kecewa
+4258,-_-,kesal
+4259,"-_-""",kesal
+4260,:),senang
+4261,streambang,siaran langsung
+4262,livestreamer,penyiar langsung
+4263,streamingml,siaran gim Mobile Legends
+4264,streamff,siaran Free Fire
+4265,streamvalo,siaran Valorant
+4266,sawerbang,memberi donasi
+4267,sawerannya,donasi
+4268,giftbang,hadiah virtual
+4269,gifter,pemberi hadiah
+4270,topgifter,pemberi hadiah terbesar
+4271,topdonator,penyumbang terbesar
+4272,modchat,moderator percakapan
+4273,modder,moderator
+4274,adminchat,administrator percakapan
+4275,spamchat,spam percakapan
+4276,spamterus,terus melakukan spam
+4277,capslockbang,huruf kapital semua
+4278,clipit,potong videonya
+4279,clipdong,tolong potong videonya
+4280,raid,mengirim penonton
+4281,raiding,mengirim penonton
+4282,viewer,penonton
+4283,viewernaik,penonton bertambah
+4284,peakviewer,jumlah penonton tertinggi
+4285,chatrame,percakapan ramai
+4286,chatsepi,percakapan sepi
+4287,openmic,mikrofon terbuka
+4288,mutebang,bisukan mikrofon
+4289,unmute,aktifkan mikrofon
+4290,push to talk,tekan untuk berbicara
+4291,shopee,Shopee
+4292,sopi,Shopee
+4293,shopi,Shopee
+4294,sopi,Shopee
+4295,shopefood,ShopeeFood
+4296,spaylater,Shopee PayLater
+4297,spinjam,Shopee Pinjam
+4298,tokped,Tokopedia
+4299,toped,Tokopedia
+4300,tokopediaa,Tokopedia
+4301,tokolijo,Tokopedia
+4302,ijo-ijo,Tokopedia
+4303,bliblii,Blibli
+4304,lazadaa,Lazada
+4305,bukalapak,Bukalapak
+4306,orens,Shopee
+4307,cekout,checkout
+4308,cekot,checkout
+4309,checkoutt,checkout
+4310,cosekarang,checkout sekarang
+4311,keranjangg,keranjang belanja
+4312,masukkeranjang,tambahkan ke keranjang
+4313,wishlistku,daftar keinginan
+4314,flashsalee,penjualan kilat
+4315,gratisongkir,gratis ongkos kirim
+4316,gratisongkirs,gratis ongkos kirim
+4317,cod,bayar di tempat
+4318,codan,bayar di tempat
+4319,codaja,bayar di tempat
+4320,bayarnanti,bayar nanti
+4321,paylater,bayar nanti
+4322,paylaterr,bayar nanti
+4323,diskon50,diskon lima puluh persen
+4324,diskongedee,diskon besar
+4325,vouchergratis,voucher gratis
+4326,voucherr,voucher
+4327,cashbackk,pengembalian dana
+4328,cashbackgede,pengembalian dana besar
+4329,murmer,murah meriah
+4330,murce,murah sekali
+4331,murahbangettt,sangat murah
+4332,murahpoll,sangat murah
+4333,racunshopee,rekomendasi belanja Shopee
+4334,racuntiktok,rekomendasi TikTok
+4335,keracunan,terpengaruh rekomendasi
+4336,keracunanshopee,terpengaruh rekomendasi Shopee
+4337,unboxingg,membuka paket
+4338,haul,hasil belanja
+4339,shoppinghaul,hasil belanja
+4340,belanjabulanan,belanja kebutuhan bulanan
+4341,jastipin,membuka jasa titip
+4342,jastipers,penyedia jasa titip
+4343,openjastip,membuka jasa titip
+4344,jastipjepang,jasa titip Jepang
+4345,jastipkorea,jasa titip Korea
+4346,jastipsingapore,jasa titip Singapura
+4347,jastipbangkok,jasa titip Bangkok
+4348,jastipmurah,jasa titip murah
+4349,jastipready,jasa titip tersedia
+4350,jastipopen,jasa titip dibuka
+4351,promo11.11,promosi 11 November
+4352,promo12.12,promosi 12 Desember
+4353,promo99,promosi 9 September
+4354,harbolnas11.11,Hari Belanja Nasional 11 November
+4355,harbolnas12.12,Hari Belanja Nasional 12 Desember
+4356,bigsalee,penjualan besar
+4357,midnightsale,penjualan tengah malam
+4358,cuci gudang,obral besar
+4359,borongsemua,membeli banyak
+4360,laperrmata,ingin membeli
+4361,fypshop,halaman rekomendasi belanja
+4362,viralshop,produk viral
+4363,viralitem,barang viral
+4364,mustbuy,harus dibeli
+4365,musthaves,barang yang harus dimiliki
+4366,worthittt,layak dibeli
+4367,gaworthit,tidak layak dibeli
+4368,bestbuy,pembelian terbaik
+4369,gooddeal,penawaran bagus
+4370,stealdeal,penawaran sangat menguntungkan
+4371,reviewjujur,ulasan jujur
+4372,honestreview,ulasan jujur
+4373,racunonline,rekomendasi belanja daring
+4374,po,pra-pesan
+4375,preorder,pra-pesan
+4376,openpo,membuka pra-pesan
+4377,closepo,menutup pra-pesan
+4378,ready stock,stok tersedia
+4379,readystock,stok tersedia
+4380,soldoutt,habis terjual
+4381,soldoutparah,habis terjual
+4382,restockdong,mohon tambah stok
+4383,restockkapan,kapan tersedia kembali
+4384,restockplease,mohon tambah stok
+4385,fastresponse,respon cepat
+4386,fastrespon,respon cepat
+4387,slowrespon,respon lambat
+4388,slowresp,respon lambat
+4389,adminfast,admin cepat merespons
+4390,adminramah,admin yang ramah
+4391,trusted,terpercaya
+4392,trustedseller,penjual terpercaya
+4393,amanahseller,penjual amanah
+4394,sellerjujur,penjual jujur
+4395,testi,testimoni
+4396,testimonii,testimoni
+4397,bintang5,penilaian lima bintang
+4398,rating5,penilaian lima bintang
+4399,pelanggansetia,pelanggan tetap
+4400,langgananbanget,sering membeli
+4401,presidennku,presiden
+4402,wapres,wakil presiden
+4403,menteri2,para menteri
+4404,pakmenteri,menteri
+4405,bukmenteri,menteri
+4406,gubernurku,gubernur
+4407,wagub,wakil gubernur
+4408,bupatii,bupati
+4409,wabup,wakil bupati
+4410,walkot,wali kota
+4411,wawalkot,wakil wali kota
+4412,dpr,Dewan Perwakilan Rakyat
+4413,dprd,Dewan Perwakilan Rakyat Daerah
+4414,dpd,Dewan Perwakilan Daerah
+4415,mpr,Majelis Permusyawaratan Rakyat
+4416,kementrian,kementerian
+4417,kemendikbud,"Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi"
+4418,kemensos,Kementerian Sosial
+4419,kemenag,Kementerian Agama
+4420,kemkes,Kementerian Kesehatan
+4421,kemkomdigi,Kementerian Komunikasi dan Digital
+4422,kemnaker,Kementerian Ketenagakerjaan
+4423,bumn,Badan Usaha Milik Negara
+4424,asn,aparatur sipil negara
+4425,pns,pegawai negeri sipil
+4426,pppk,pegawai pemerintah dengan perjanjian kerja
+4427,cpns,calon pegawai negeri sipil
+4428,cpns2026,seleksi calon pegawai negeri sipil
+4429,skd,seleksi kompetensi dasar
+4430,skb,seleksi kompetensi bidang
+4431,casn,calon aparatur sipil negara
+4432,ormas,organisasi masyarakat
+4433,lsm,lembaga swadaya masyarakat
+4434,kpk,Komisi Pemberantasan Korupsi
+4435,kejagung,Kejaksaan Agung
+4436,mahkamahagung,Mahkamah Agung
+4437,mk,Mahkamah Konstitusi
+4438,bawaslu,Badan Pengawas Pemilu
+4439,kpu,Komisi Pemilihan Umum
+4440,ombudsman,Ombudsman
+4441,kantorku,kantor saya
+4442,anakkantor,pegawai kantor
+4443,budakkorporat,pegawai perusahaan
+4444,budakcorporate,pegawai perusahaan
+4445,budakoffice,pegawai kantor
+4446,anakstartup,pegawai startup
+4447,kantoranbanget,bergaya pekerja kantoran
+4448,meetinglagi,rapat lagi
+4449,meetingterus,terus rapat
+4450,zoommeeting,rapat daring
+4451,gmeet,Google Meet
+4452,meetgoogle,Google Meet
+4453,teamsmeeting,Microsoft Teams
+4454,slack,Slack
+4455,slackchannel,saluran Slack
+4456,notulensi,catatan rapat
+4457,mom,risalah rapat
+4458,mommeeting,risalah rapat
+4459,briefing,pengarahan
+4460,debrief,evaluasi kegiatan
+4461,followup,tindak lanjut
+4462,followupp,tindak lanjut
+4463,syncup,penyelarasan
+4464,standupmeeting,rapat singkat
+4465,oneonone,pertemuan individu
+4466,performance review,evaluasi kinerja
+4467,annualreview,evaluasi tahunan
+4468,appraisal,penilaian kinerja
+4469,targetkerja,sasaran kerja
+4470,kerjakerasbos,bekerja keras
+4471,lemburlagi,lembur lagi
+4472,lemburterus,terus lembur
+4473,burnoutbanget,sangat kelelahan
+4474,quarterlifecrisis,krisis seperempat abad
+4475,midlifecrisis,krisis paruh baya
+4476,salaryman,pegawai tetap
+4477,anakhr,pegawai sumber daya manusia
+4478,anakfinance,pegawai keuangan
+4479,anakit,pegawai teknologi informasi
+4480,anakmarketing,pegawai pemasaran
+4481,anaksales,pegawai penjualan
+4482,anakoperasional,pegawai operasional
+4483,anaklegal,pegawai hukum
+4484,anakga,pegawai urusan umum
+4485,anakprocurement,pegawai pengadaan
+4486,kantorpusat,kantor pusat
+4487,kantorcabang,kantor cabang
+4488,openrecruitment,pembukaan rekrutmen
+4489,openhire,membuka lowongan
+4490,headhunterrr,pencari talenta
+4491,headhunt,mencari talenta
+4492,walkin,wawancara langsung
+4493,offeringg,penawaran kerja
+4494,resigndulu,mengundurkan diri
+4495,cabutdari kantor,mengundurkan diri
+4496,firstday,hari pertama bekerja
+4497,lastday,hari terakhir bekerja
+4498,handover,serah terima pekerjaan
+4499,exitinterview,wawancara keluar
+4500,careerpath,jalur karier
+4501,anakskripsi,mahasiswa yang mengerjakan skripsi
+4502,anakta,mahasiswa tugas akhir
+4503,mahasiswakupu,mahasiswa yang hanya kuliah-pulang
+4504,mahasiswaaktif,mahasiswa aktif
+4505,mahasiswaberprestasi,mahasiswa berprestasi
+4506,magerkuliah,malas kuliah
+4507,titipabsen,meminta orang lain mengisi absensi
+4508,absenonline,absensi daring
+4509,presensi,kehadiran
+4510,skipkelas,tidak masuk kelas
+4511,cabutkelas,keluar dari kelas
+4512,dospem,dosen pembimbing
+4513,dosbing,dosen pembimbing
+4514,kajur,ketua jurusan
+4515,sekprodi,sekretaris program studi
+4516,kaprodii,ketua program studi
+4517,dekanat,kantor dekan
+4518,rektorrr,rektor
+4519,cumlaudee,cum laude
+4520,summa cumlaude,summa cum laude
+4521,ipk4,"indeks prestasi kumulatif 4,00"
+4522,semesterpendek,semester antara
+4523,cutisemester,cuti akademik
+4524,dropout,putus studi
+4525,do,putus studi
+4526,krs,kartu rencana studi
+4527,khs,kartu hasil studi
+4528,sks,satuan kredit semester
+4529,yudisiumku,yudisium
+4530,alumnikampus,alumni kampus
+4531,gymbro,pecinta kebugaran
+4532,gymrat,orang yang rajin ke pusat kebugaran
+4533,legday,hari latihan kaki
+4534,chestday,hari latihan dada
+4535,backday,hari latihan punggung
+4536,armday,hari latihan lengan
+4537,pushday,hari latihan dorong
+4538,pullday,hari latihan tarik
+4539,proteinshake,minuman protein
+4540,wheyprotein,protein whey
+4541,preworkout,minuman sebelum olahraga
+4542,postworkout,pemulihan setelah olahraga
+4543,caloriedeficit,defisit kalori
+4544,caloriesurplus,surplus kalori
+4545,bodygoals,bentuk tubuh impian
+4546,fitnessjourney,perjalanan kebugaran
+4547,fitcheckkk,pengecekan penampilan
+4548,bodyrecomp,komposisi ulang tubuh
+4549,gainmuscle,menambah massa otot
+4550,loseweight,menurunkan berat badan
+4551,fatloss,pengurangan lemak
+4552,weightloss,penurunan berat badan
+4553,dietmulaibesok,mulai diet besok
+4554,dietgagal,gagal diet
+4555,cheatmeal,makanan di luar diet
+4556,mealprep,persiapan makanan
+4557,clean eating,pola makan sehat
+4558,intermittentfasting,puasa berselang
+4559,ifdiet,puasa berselang
+4560,stepchallenge,tantangan langkah
+4561,10ksteps,sepuluh ribu langkah
+4562,marathoner,pelari maraton
+4563,runnerlife,gaya hidup pelari
+4564,lari pagi,berlari di pagi hari
+4565,larisore,berlari di sore hari
+4566,healty,sehat
+4567,healtylife,gaya hidup sehat
+4568,healthylifestyle,gaya hidup sehat
+4569,wellness,kesejahteraan
+4570,selfcare,perawatan diri
+4571,skincareroutine,rutinitas perawatan kulit
+4572,skincarean,menggunakan perawatan kulit
+4573,glowup,berkembang menjadi lebih baik
+4574,glowupbanget,berkembang pesat
+4575,glowinggg,bercahaya
+4576,glowingskin,kulit bercahaya
+4577,acnefighter,pejuang jerawat
+4578,jerawatan,berjerawat
+4579,jerawatmembandel,jerawat yang sulit hilang
+4580,sunscreen,tabir surya
+4581,moisturizer,pelembap
+4582,cleanser,pembersih wajah
+4583,serumwajah,serum wajah
+4584,toner,penyegar wajah
+4585,retinol,retinol
+4586,niacinamide,niacinamide
+4587,salicylicacid,asam salisilat
+4588,cicacream,krim cica
+4589,sheetmask,masker lembar
+4590,facialwash,pembersih wajah
+4591,maskeran,menggunakan masker wajah
+4592,hairtreatment,perawatan rambut
+4593,hairgoals,rambut impian
+4594,badhairday,hari dengan rambut yang sulit diatur
+4595,barberlife,gaya hidup pencinta barbershop
+4596,barbershop,tempat potong rambut
+4597,potongrambutdulu,memotong rambut terlebih dahulu
+4598,spa day,hari perawatan tubuh
+4599,me time,waktu untuk diri sendiri
+4600,selfreward,hadiah untuk diri sendiri
+4601,mukbang,siaran makan
+4602,mukbangg,siaran makan
+4603,foodvlog,video blog makanan
+4604,foodreview,ulasan makanan
+4605,foodhunting,berburu makanan
+4606,kulinerhits,kuliner populer
+4607,kulineranlagi,wisata kuliner
+4608,jajankuy,ayo jajan
+4609,jajandulu,jajan dahulu
+4610,jajanterus,sering jajan
+4611,laperrr,lapar
+4612,laperrrr,lapar
+4613,laparbanget,sangat lapar
+4614,lapermata,ingin membeli/makan
+4615,kenyangpoll,sangat kenyang
+4616,kenyangbanget,sangat kenyang
+4617,makanenakk,makanan enak
+4618,enakpoll,sangat enak
+4619,enakbangett,sangat enak
+4620,yummyyy,lezat
+4621,pedesgila,sangat pedas
+4622,pedespoll,sangat pedas
+4623,micinlover,pecinta makanan gurih
+4624,anakseblak,pecinta seblak
+4625,seblakpride,pecinta seblak
+4626,baksolover,pecinta bakso
+4627,mieayamlover,pecinta mi ayam
+4628,miegacoan,Mi Gacoan
+4629,mixuee,Mixue
+4630,eskrimviral,es krim populer
+4631,kopitubruk,kopi tubruk
+4632,kopikekinian,kopi modern
+4633,nongkicafee,berkumpul di kafe
+4634,caféhopping,berkunjung ke beberapa kafe
+4635,brunch,sarapan dan makan siang
+4636,lunchdate,makan siang bersama
+4637,dinnerdate,makan malam bersama
+4638,midnightsnack,camilan tengah malam
+4639,allucaneat,makan sepuasnya
+4640,ayce,makan sepuasnya
+4641,burnmoney,menghabiskan uang
+4642,jajanteros,sering jajan
+4643,anakhealingkuliner,pecinta wisata kuliner
+4644,kulinernight,wisata kuliner malam
+4645,warteg,warung tegal
+4646,warmindo,warung makan Indomie
+4647,angkringan,warung angkringan
+4648,naspad,nasi padang
+4649,nasgor,nasi goreng
+4650,indomiee,Indomie
+4651,motovlog,video blog otomotif
+4652,anakmotorbanget,pecinta motor
+4653,anakmobil,pecinta mobil
+4654,modifmotor,modifikasi motor
+4655,modifmobil,modifikasi mobil
+4656,touringbareng,berkendara bersama
+4657,sunmorr,berkendara pagi
+4658,nightridee,berkendara malam
+4659,gaspolmotor,berkendara cepat
+4660,moge,motor gede
+4661,mogee,motor gede
+4662,cckecil,kapasitas mesin kecil
+4663,ccgede,kapasitas mesin besar
+4664,anakvespa,pecinta Vespa
+4665,vespalover,pecinta Vespa
+4666,anaksenja,pecinta senja
+4667,otwspbu,menuju SPBU
+4668,isi bensin,mengisi bahan bakar
+4669,bbmnaik,harga bahan bakar naik
+4670,pertamax,Pertamax
+4671,pertalite,Pertalite
+4672,solar,bahan bakar solar
+4673,servismotor,servis motor
+4674,gantioil,mengganti oli
+4675,banbocor,ban bocor
+4676,mogok,kendaraan tidak dapat berjalan
+4677,macetparah,kemacetan parah
+4678,kenatilang,mendapat tilang
+4679,simsim,surat izin mengemudi
+4680,stnk,surat tanda nomor kendaraan
+4681,ayahbunda,orang tua
+4682,ayahanda,ayah
+4683,bundaa,ibu
+4684,mamakece,ibu
+4685,papah,ayah
+4686,papii,ayah
+4687,mamii,ibu
+4688,anakpertama,anak sulung
+4689,anakbungsu,anak terakhir
+4690,middlechild,anak tengah
+4691,secondchild,anak kedua
+4692,parenting,pengasuhan
+4693,newmom,ibu baru
+4694,newdad,ayah baru
+4695,busuicheck,ibu menyusui
+4696,bumil,ibu hamil
+4697,busui,ibu menyusui
+4698,mpasi,makanan pendamping ASI
+4699,dede bayi,bayi
+4700,bayigemoy,bayi yang menggemaskan
+4701,anakkecilku,anak saya
+4702,momlife,kehidupan ibu
+4703,dadlife,kehidupan ayah
+4704,familytime,waktu bersama keluarga
+4705,qualitytime,waktu berkualitas
+4706,familygoals,keluarga ideal
+4707,rumahtangga,kehidupan rumah tangga
+4708,parentingtips,tips pengasuhan
+4709,gentleparenting,pengasuhan lembut
+4710,tantrum,ledakan emosi anak
+4711,financialcheckup,pemeriksaan keuangan
+4712,nabungemas,menabung emas
+4713,danadarurat,dana darurat
+4714,financialplanner,perencana keuangan
+4715,cuanterusss,selalu untung
+4716,bokek,tidak punya uang
+4717,bokekk,tidak punya uang
+4718,bokekparah,sangat tidak punya uang
+4719,tanggaltua,akhir bulan
+4720,akhirbulan,akhir bulan
+4721,gajimasuk,gaji diterima
+4722,gajiannih,hari gajian
+4723,dompetmenangis,kehabisan uang
+4724,dompettipis,sedikit uang
+4725,saldomenipis,saldo hampir habis
+4726,sultanmendadak,tiba-tiba kaya
+4727,miskinajalah,merasa miskin
+4728,hematpangkal,hemat itu penting
+4729,frugalliving,hidup hemat
+4730,financialindependence,kemandirian finansial
+4731,contentday,hari membuat konten
+4732,ngonten,membuat konten
+4733,ngontenterus,sering membuat konten
+4734,kontenkreator,pembuat konten
+4735,influencerr,influencer
+4736,selebgram,selebritas Instagram
+4737,tiktoker,kreator TikTok
+4738,youtuberr,YouTuber
+4739,podcastan,membuat siniar
+4740,podcasttime,waktu siniar
+4741,studiosetup,pengaturan studio
+4742,ringlight,lampu cincin
+4743,micwireless,mikrofon nirkabel
+4744,kamerasetup,pengaturan kamera
+4745,kontenviral,konten populer
+4746,viralbangett,sangat viral
+4747,meledakviews,tayangan meningkat pesat
+4748,jutaanviews,jutaan tayangan
+4749,kontenfyp,konten yang masuk rekomendasi
+4750,fypteruss,sering masuk rekomendasi
+4751,branddeal,kerja sama merek
+4752,paidpromote,promosi berbayar
+4753,paidpartnership,kemitraan berbayar
+4754,kolab,kolaborasi
+4755,collabb,kolaborasi
+4756,kolabdong,ajak kolaborasi
+4757,endorsean,promosi berbayar
+4758,ugccreator,pembuat konten pengguna
+4759,ugcvideo,video konten pengguna
+4760,socialmediaagency,agensi media sosial
+4761,viralhook,pembuka viral
+4762,hookbanget,pembuka menarik
+4763,captionmenarik,keterangan menarik
+4764,captionviral,keterangan viral
+4765,scriptkonten,naskah konten
+4766,kontenedukasi,konten pendidikan
+4767,kontenhiburan,konten hiburan
+4768,konteninspiratif,konten inspiratif
+4769,kontenrelate,konten yang relevan
+4770,relatebangettt,sangat relevan
+4771,relatepol,sangat relevan
+4772,deeprelate,sangat sesuai pengalaman
+4773,moodbangett,sesuai suasana hati
+4774,vibesbangett,memiliki suasana yang kuat
+4775,vibesnyadapet,suasananya terasa
+4776,aestheticvibes,suasana estetis
+4777,cozyvibes,suasana nyaman
+4778,chillvibes,suasana santai
+4779,weekendvibess,suasana akhir pekan
+4780,fridaymood,suasana hari Jumat
+4781,mondaymood,suasana hari Senin
+4782,sundayreset,persiapan untuk minggu baru
+4783,resetday,hari untuk mengatur ulang
+4784,productiveweek,minggu yang produktif
+4785,dailyroutine,rutinitas harian
+4786,morningroutine,rutinitas pagi
+4787,nightroutine,rutinitas malam
+4788,lifeupdate,pembaruan kehidupan
+4789,weeklydump,unggahan mingguan
+4790,photodumpday,hari unggahan foto acak
+4791,memoriesdump,unggahan kenangan
+4792,oldbutgold,lama tetapi berharga
+4793,throwbackkk,kilas balik
+4794,nostalgic,penuh nostalgia
+4795,goodoldtimes,masa lalu yang indah
+4796,chapterbaru,babak baru
+4797,newbeginning,awal yang baru
+4798,freshchapter,babak yang baru
+4799,roadtosuccess,jalan menuju kesuksesan
+4800,onestepatatime,selangkah demi selangkah
+4801,smh,menggelengkan kepala karena kecewa
+4802,afaikbro,sepanjang yang saya ketahui
+4803,ikr,aku juga berpikir begitu
+4804,ngl,jujur saja
+4805,imo,menurut saya
+4806,fomo banget,takut ketinggalan
+4807,yolo,hidup hanya sekali
+4808,tmi,terlalu banyak informasi
+4809,tl;dr,ringkasan singkat
+4810,oopss,ups
+4811,oopsie,ups
+4812,lilbro,adik
+4813,bigbro,kakak laki-laki
+4814,bigsis,kakak perempuan
+4815,famz,keluarga/teman dekat
+4816,bestiepie,sahabat
+4817,homiegang,kelompok teman
+4818,ganggang,kelompok
+4819,bestiebear,sahabat
+4820,bestiecakep,sahabat
+4821,latecheckout,keluar hotel lebih lambat
+4822,earlycheckin,masuk hotel lebih awal
+4823,staycayy,berlibur di dekat rumah
+4824,healingtrip,perjalanan untuk relaksasi
+4825,healingmode,mode beristirahat
+4826,workcation,bekerja sambil berlibur
+4827,wanderlust,hasrat untuk bepergian
+4828,backpacker,pelancong hemat
+4829,solo traveling,bepergian sendiri
+4830,solotrip,perjalanan sendiri
+4831,tripbareng,perjalanan bersama
+4832,liburanmurah,liburan hemat
+4833,budgettrip,perjalanan hemat
+4834,traveldiaries,catatan perjalanan
+4835,travelgram,konten perjalanan
+4836,passportready,paspor siap digunakan
+4837,checkinbandara,lapor keberangkatan di bandara
+4838,boardingtime,waktu naik pesawat
+4839,delayflight,penerbangan tertunda
+4840,red-eye flight,penerbangan malam
+4841,magerbangun,malas bangun
+4842,tidurduluaja,tidur dahulu
+4843,begadangterus,sering begadang
+4844,insomniagang,mengalami sulit tidur
+4845,sleepdeprived,kurang tidur
+4846,powernap,tidur singkat
+4847,naptime,waktu tidur siang
+4848,rebahandulu,beristirahat dahulu
+4849,rebahanmode,mode beristirahat
+4850,santuyyy,santai
+4851,santai aja bro,tetap santai
+4852,pelanpelanaja,perlahan saja
+4853,takeiteasy,tenang saja
+4854,slowliving,hidup dengan tenang
+4855,mindfulness,kesadaran penuh
+4856,journaling,menulis jurnal
+4857,gratitudejournal,jurnal rasa syukur
+4858,manifesting,memvisualisasikan harapan
+4859,manifestasi,manifestasi
+4860,visionboard,papan visi
+4861,2026goals,target tahun 2026
+4862,lifegoals,tujuan hidup
+4863,bucketlist,daftar keinginan
+4864,dreambig,bermimpi besar
+4865,smallwins,pencapaian kecil
+4866,winnersmindset,pola pikir pemenang
+4867,growthmindset,pola pikir berkembang
+4868,abundance,kelimpahan
+4869,abundancemindset,pola pikir kelimpahan
+4870,positivethinking,berpikir positif
+4871,sidehustle,pekerjaan sampingan
+4872,passiveincome,pendapatan pasif
+4873,multipleincome,berbagai sumber pendapatan
+4874,financialfreedom,kebebasan finansial
+4875,richmindset,pola pikir kaya
+4876,millionairemindset,pola pikir jutawan
+4877,hustlemode,mode bekerja keras
+4878,grindneverstops,kerja keras tidak berhenti
+4879,ceointraining,calon pemimpin perusahaan
+4880,futureceo,calon CEO
+4881,startuplife,kehidupan startup
+4882,buildinpublic,membangun secara terbuka
+4883,solobuilder,pembangun mandiri
+4884,indiehacker,pengembang independen
+4885,nocode,tanpa pemrograman
+4886,lowcode,pemrograman minimal
+4887,hackathon,kompetisi inovasi
+4888,startupweekend,acara startup
+4889,demoday,hari presentasi
+4890,pitchnight,malam presentasi bisnis
+4891,investorready,siap bertemu investor
+4892,fundraisingmode,sedang mencari pendanaan
+4893,bootstrapped,dibiayai sendiri
+4894,scaleup,meningkatkan skala usaha
+4895,hypergrowth,pertumbuhan sangat cepat
+4896,leanstartup,startup ramping
+4897,mvp,produk minimum layak
+4898,pmf,kesesuaian produk dan pasar
+4899,growthhacking,strategi pertumbuhan
+4900,retentionrate,tingkat retensi
+4901,anakkos,penghuni rumah kos
+4902,anakkost,penghuni rumah kos
+4903,kostlife,kehidupan anak kos
+4904,anakrantau,perantau
+4905,rantaulife,kehidupan perantau
+4906,uangbulanan,uang saku bulanan
+4907,mieakhirbulan,mi instan saat akhir bulan
+4908,survivalmode,mode bertahan hidup
+4909,tanggaltua vibes,suasana akhir bulan
+4910,dompetkosong,tidak memiliki uang
+4911,wartegsurvival,bertahan hidup dengan warteg
+4912,hematmode,mode hemat
+4913,iritmax,sangat hemat
+4914,anakbeasiswa,penerima beasiswa
+4915,scholarshiphunter,pemburu beasiswa
+4916,pejuangbeasiswa,pejuang beasiswa
+4917,lolosbeasiswa,diterima beasiswa
+4918,interviewbeasiswa,wawancara beasiswa
+4919,essaybeasiswa,esai beasiswa
+4920,motivationletter,surat motivasi
+4921,loakademik,surat rekomendasi akademik
+4922,kampusimpian,kampus impian
+4923,kuliahdiluarnegeri,kuliah di luar negeri
+4924,exchangeprogram,program pertukaran pelajar
+4925,studentexchange,pertukaran pelajar
+4926,erasmus,program Erasmus
+4927,lpdp,LPDP
+4928,chevening,Beasiswa Chevening
+4929,fulbright,Beasiswa Fulbright
+4930,daad,Beasiswa DAAD
+4931,studygram,konten belajar
+4932,studywithme,belajar bersama
+4933,pomodorotime,waktu teknik pomodoro
+4934,belajardulu,belajar dahulu
+4935,belajaryuk,ayo belajar
+4936,produktifhariini,produktif hari ini
+4937,productiveaf,sangat produktif
+4938,deepfocus,fokus mendalam
+4939,focusmodeon,mode fokus aktif
+4940,studyplaylist,daftar putar belajar
+4941,lofi,musik santai
+4942,lofibeats,musik lo-fi
+4943,studyvibes,suasana belajar
+4944,perpuslife,kehidupan di perpustakaan
+4945,nugas,mengerjakan tugas
+4946,nugasbareng,mengerjakan tugas bersama
+4947,deadlinebesok,tenggat besok
+4948,sistemkebutsemalam,mengerjakan semalam
+4949,begadangnugas,begadang mengerjakan tugas
+4950,pejuangdeadline,pejuang tenggat waktu
+4951,selfimprovement,pengembangan diri
+4952,becomebetter,menjadi lebih baik
+4953,1percentbetter,lebih baik satu persen
+4954,atomic habits,kebiasaan kecil yang baik
+4955,disciplineequalsfreedom,disiplin membawa kebebasan
+4956,consistencyiskey,konsistensi adalah kunci
+4957,stayhungry,tetap haus akan ilmu
+4958,stayfoolish,tetap rendah hati
+4959,trusttheprocess,percayai proses
+4960,enjoythejourney,nikmati perjalanan
+4961,moodbooster,peningkat suasana hati
+4962,dopaminehit,lonjakan dopamin
+4963,dopaminedetox,detoks dopamin
+4964,digitalminimalism,minimalisme digital
+4965,declutter,merapikan
+4966,cleanmyroom,membersihkan kamar
+4967,resetmylife,memulai kembali hidup
+4968,newme,versi baru diri sendiri
+4969,glowupseason,masa berkembang
+4970,hotgirlwalk,jalan santai untuk kesehatan
+4971,thatgirl,gaya hidup ideal
+4972,softlife,hidup nyaman
+4973,coquette,gaya feminin
+4974,cleangirl,gaya sederhana dan rapi
+4975,oldmoney,gaya klasik mewah
+4976,quietluxury,kemewahan yang sederhana
+4977,mobwifeaesthetic,gaya istri mafia
+4978,darkacademia,estetika akademik gelap
+4979,lightacademia,estetika akademik terang
+4980,cottagecore,estetika pedesaan
+4981,minimalistlife,gaya hidup minimalis
+4982,capsulewardrobe,lemari pakaian minimalis
+4983,ootdcheck,pemeriksaan pakaian hari ini
+4984,fitcheck,pemeriksaan penampilan
+4985,dripcheck,pemeriksaan gaya berpakaian
+4986,drippy,bergaya keren
+4987,firefit,pakaian yang sangat bagus
+4988,fitgoals,gaya berpakaian impian
+4989,thrift,belanja barang bekas
+4990,thrifting,berbelanja barang bekas
+4991,thriftshop,toko barang bekas
+4992,preloved,barang bekas layak pakai
+4993,localbrand,merek lokal
+4994,supportlocal,dukung produk lokal
+4995,banggalokal,bangga produk lokal
+4996,madeinindonesia,buatan Indonesia
+4997,lokalpride,kebanggaan lokal
+4998,indonesiabanget,sangat Indonesia
+4999,merahputihselalu,selalu mencintai Indonesia
+5000,halfwayto10k,setengah jalan menuju 10.000 entri
